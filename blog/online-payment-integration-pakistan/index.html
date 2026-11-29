@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards | Lishaq Solutions</title>
+
+    <meta name="description" content="Learn how to accept online payments in Pakistan using Raast, digital wallets and card gateways. Compare options and plan secure e-commerce checkout integration.">
+
+    <meta name="robots" content="index,follow">
+
+    <link rel="canonical" href="https://lishaqsolutions.com/blog/online-payment-integration-pakistan/">
+
+    <meta property="og:type" content="article">
+
+    <meta property="og:title" content="How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards">
+
+    <meta property="og:description" content="Learn how to accept online payments in Pakistan using Raast, digital wallets and card gateways. Compare options and plan secure e-commerce checkout integration.">
+
+    <meta property="og:url" content="https://lishaqsolutions.com/blog/online-payment-integration-pakistan/">
+
+    <meta property="og:image" content="https://lishaqsolutions.com/images/blogs/online-payment-integration-pakistan.webp">
+
+    <meta property="og:site_name" content="Lishaq Solutions">
+
+    <meta property="og:locale" content="en_US">
+
+    <meta property="og:image:alt" content="Lishaq Solutions">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards">
+
+    <meta name="twitter:description" content="Learn how to accept online payments in Pakistan using Raast, digital wallets and card gateways. Compare options and plan secure e-commerce checkout integration.">
+
+    <meta name="twitter:image" content="https://lishaqsolutions.com/images/blogs/online-payment-integration-pakistan.webp">
+
+    <link rel="icon" href="/images/logo.png" type="image/png">
+
+    <link rel="stylesheet" href="/css/styles.min.css">
+    <style>
+        /* =========================================================
+   Lishaq Solutions
+   Blog Experience
+   ========================================================= */
+
+.blog-hero {
+    position: relative;
+    padding: 96px 0 62px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.blog-hero::before {
+    content: "";
+    position: absolute;
+    width: 700px;
+    height: 400px;
+    top: -250px;
+    left: 50%;
+    transform: translateX(-50%);
+    background:
+        radial-gradient(
+            circle,
+            rgba(47, 123, 255, .20),
+            transparent 68%
+        );
+    pointer-events: none;
+}
+
+.blog-hero-content {
+    position: relative;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.blog-hero .eyebrow {
+    margin-bottom: 14px;
+}
+
+.blog-hero h1 {
+    margin: 0;
+    font-size: clamp(2.7rem, 6vw, 4.8rem);
+    line-height: 1;
+    letter-spacing: -.05em;
+}
+
+.blog-hero p {
+    max-width: 690px;
+    margin: 22px auto 0;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   Blog controls
+   ========================================================= */
+
+.blog-library {
+    padding-top: 20px;
+}
+
+.blog-toolbar {
+    display: grid;
+    grid-template-columns: minmax(280px, 1fr) auto;
+    grid-template-areas:
+        "search status"
+        "filters filters";
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 28px;
+    padding: 12px;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 16px;
+    background: rgba(15,23,51,.55);
+    backdrop-filter: blur(16px);
+}
+
+.blog-search {
+    grid-area: search;
+    position: relative;
+}
+
+.blog-search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--primary);
+    pointer-events: none;
+}
+
+.blog-search input {
+    width: 100%;
+    height: 48px;
+    padding: 0 16px 0 44px;
+    border: 1px solid rgba(120,180,255,.14);
+    border-radius: 10px;
+    outline: none;
+    background: rgba(8,13,32,.70);
+    color: var(--text);
+    font: inherit;
+}
+
+.blog-search input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(79,195,255,.07);
+}
+
+.blog-search input::placeholder {
+    color: var(--muted);
+}
+
+.blog-status {
+    grid-area: status;
+    margin: 0;
+    color: var(--muted);
+    font-size: .76rem;
+}
+
+.blog-filters {
+    grid-area: filters;
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.blog-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.blog-filter {
+    flex: 0 0 auto;
+    padding: 8px 13px;
+    border: 1px solid rgba(120,180,255,.12);
+    border-radius: 999px;
+    background: rgba(255,255,255,.025);
+    color: var(--muted);
+    font: inherit;
+    font-size: .76rem;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.blog-filter:hover {
+    color: var(--text);
+    border-color: rgba(110,224,255,.25);
+}
+
+.blog-filter.active {
+    color: #06122a;
+    background: var(--gradient-primary);
+    border-color: transparent;
+}
+
+
+/* =========================================================
+   Featured
+   ========================================================= */
+
+.blog-featured-wrap {
+    margin-bottom: 30px;
+}
+
+.blog-featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+    min-height: 450px;
+    overflow: hidden;
+    border: 1px solid rgba(120,180,255,.12);
+    border-radius: 22px;
+    background: #101936;
+    box-shadow: 0 25px 65px rgba(0,0,0,.28);
+    transition: .3s ease;
+}
+
+.blog-featured:hover {
+    transform: translateY(-4px);
+    border-color: rgba(110,224,255,.26);
+}
+
+.blog-featured-image {
+    position: relative;
+    min-height: 450px;
+    overflow: hidden;
+}
+
+.blog-featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.blog-featured:hover .blog-featured-image img {
+    transform: scale(1.04);
+}
+
+.blog-featured-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            180deg,
+            transparent 45%,
+            rgba(5,9,23,.35)
+        );
+}
+
+.blog-featured-badge {
+    position: absolute;
+    z-index: 2;
+    top: 18px;
+    left: 18px;
+    padding: 6px 10px;
+    border: 1px solid rgba(110,224,255,.20);
+    border-radius: 999px;
+    background: rgba(7,12,30,.72);
+    color: var(--primary);
+    font-size: .66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    backdrop-filter: blur(10px);
+}
+
+.blog-featured-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 48px;
+}
+
+.blog-featured-kicker {
+    margin-bottom: 16px;
+    color: var(--primary);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.blog-featured-body h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(1.7rem, 3vw, 2.75rem);
+    line-height: 1.08;
+    letter-spacing: -.035em;
+}
+
+.blog-featured-body p {
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: .92rem;
+    line-height: 1.8;
+}
+
+.blog-featured-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: .74rem;
+}
+
+.blog-featured-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-top: 27px;
+    color: var(--primary);
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   Cards
+   ========================================================= */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 20px;
+}
+
+.blog-card-v2 {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 16px;
+    background: #101936;
+    box-shadow: 0 16px 38px rgba(0,0,0,.18);
+    transition: .3s ease;
+}
+
+.blog-card-v2:hover {
+    transform: translateY(-5px);
+    border-color: rgba(110,224,255,.24);
+    box-shadow: 0 22px 55px rgba(0,0,0,.28);
+}
+
+.blog-card-image {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.blog-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .55s ease;
+}
+
+.blog-card-v2:hover .blog-card-image img {
+    transform: scale(1.05);
+}
+
+.blog-card-category {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    z-index: 2;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: rgba(7,12,30,.78);
+    border: 1px solid rgba(110,224,255,.16);
+    color: var(--primary);
+    font-size: .65rem;
+    font-weight: 700;
+    backdrop-filter: blur(8px);
+}
+
+.blog-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 235px;
+    padding: 19px;
+}
+
+.blog-card-meta {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: .69rem;
+}
+
+.blog-card-content h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.12rem;
+    line-height: 1.35;
+}
+
+.blog-card-content p {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .83rem;
+    line-height: 1.7;
+}
+
+.blog-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 17px;
+    border-top: 1px solid rgba(120,180,255,.07);
+}
+
+.blog-card-author {
+    overflow: hidden;
+    color: var(--muted);
+    font-size: .68rem;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.blog-card-link {
+    flex: 0 0 auto;
+    color: var(--primary);
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.blog-hidden {
+    display: none !important;
+}
+
+
+/* =========================================================
+   Blog CTA
+   ========================================================= */
+
+.blog-business-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 38px;
+    border: 1px solid rgba(110,224,255,.11);
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            125deg,
+            rgba(19,28,61,.94),
+            rgba(12,20,45,.92)
+        );
+}
+
+.blog-business-cta h2 {
+    margin: 0;
+    max-width: 720px;
+    color: var(--text);
+    font-size: clamp(1.45rem, 3vw, 2.1rem);
+    line-height: 1.15;
+}
+
+.blog-business-cta p {
+    max-width: 660px;
+    margin-top: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   ARTICLE
+   ========================================================= */
+
+#blogPost {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+}
+
+.article-page {
+    padding: 55px 20px 95px;
+}
+
+.article-top {
+    width: min(980px, 100%);
+    margin: 0 auto;
+}
+
+.article-back {
+    display: inline-flex;
+    gap: 7px;
+    margin-bottom: 22px;
+    color: var(--muted);
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.article-back:hover {
+    color: var(--primary);
+}
+
+.article-category {
+    display: inline-flex;
+    padding: 6px 10px;
+    border: 1px solid rgba(110,224,255,.15);
+    border-radius: 7px;
+    background: rgba(110,224,255,.05);
+    color: var(--primary);
+    font-size: .67rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .11em;
+}
+
+.article-page h1 {
+    max-width: 960px;
+    margin: 15px 0 0;
+    color: var(--text);
+    font-size: clamp(2.2rem, 5vw, 4.3rem);
+    line-height: 1.02;
+    letter-spacing: -.045em;
+}
+
+.article-deck {
+    max-width: 820px;
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 1.06rem;
+    line-height: 1.8;
+}
+
+.article-meta-v2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: .76rem;
+}
+
+.article-cover-v2 {
+    width: min(1120px, 100%);
+    margin: 34px auto 0;
+    aspect-ratio: 16 / 8.3;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgba(120,180,255,.12);
+    background: var(--surface);
+    box-shadow: 0 25px 65px rgba(0,0,0,.28);
+}
+
+.article-cover-v2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   Reading Layout
+   ========================================================= */
+
+.article-shell {
+    width: min(1120px, 100%);
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: minmax(0, 760px) 250px;
+    gap: 55px;
+    align-items: start;
+}
+
+.article-main {
+    min-width: 0;
+}
+
+.article-sidebar {
+    min-width: 0;
+}
+
+.article-sidebar-inner {
+    position: sticky;
+    top: 95px;
+}
+
+
+/* =========================================================
+   Share
+   ========================================================= */
+
+.article-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 30px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid rgba(120,180,255,.09);
+}
+
+.article-actions-label {
+    color: var(--muted);
+    font-size: .72rem;
+    margin-right: 3px;
+}
+
+.article-action {
+    padding: 7px 11px;
+    border: 1px solid rgba(120,180,255,.11);
+    border-radius: 8px;
+    background: rgba(255,255,255,.025);
+    color: var(--muted);
+    font: inherit;
+    font-size: .70rem;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.article-action:hover {
+    color: var(--primary);
+    border-color: rgba(110,224,255,.24);
+    background: rgba(110,224,255,.045);
+}
+
+
+/* =========================================================
+   Article Typography
+   ========================================================= */
+
+.article-body {
+    max-width: 760px;
+    color: rgba(234,240,255,.88);
+    font-size: 1.03rem;
+    line-height: 1.92;
+}
+
+.article-body p {
+    margin: 0 0 23px;
+    color: rgba(234,240,255,.85);
+}
+
+.article-body h2 {
+    margin: 52px 0 16px;
+    color: var(--text);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -.03em;
+    scroll-margin-top: 105px;
+}
+
+.article-body h2::before {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    margin-bottom: 11px;
+    border-radius: 999px;
+    background: var(--gradient-primary);
+}
+
+.article-body h3 {
+    margin: 36px 0 12px;
+    color: var(--text);
+    font-size: 1.25rem;
+    line-height: 1.3;
+    scroll-margin-top: 105px;
+}
+
+.article-body h4 {
+    margin: 28px 0 10px;
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.article-body a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-decoration-color: rgba(110,224,255,.30);
+    text-underline-offset: 3px;
+}
+
+.article-body ul,
+.article-body ol {
+    margin: 0 0 25px;
+    padding-left: 1.35rem;
+}
+
+.article-body li {
+    margin-bottom: 8px;
+}
+
+.article-body li::marker {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   Code
+   ========================================================= */
+
+.article-body pre {
+    margin: 28px 0;
+    padding: 20px;
+    overflow-x: auto;
+    border: 1px solid rgba(120,180,255,.11);
+    border-radius: 13px;
+    background: #080d22;
+    box-shadow: 0 14px 35px rgba(0,0,0,.18);
+}
+
+.article-body pre code {
+    padding: 0;
+    background: transparent;
+    color: #dce8ff;
+    font-family:
+        "JetBrains Mono",
+        Consolas,
+        monospace;
+    font-size: .82rem;
+    line-height: 1.8;
+}
+
+.article-body :not(pre) > code {
+    padding: 3px 7px;
+    border-radius: 6px;
+    background: rgba(110,224,255,.055);
+    color: var(--neon);
+    font-family:
+        "JetBrains Mono",
+        monospace;
+    font-size: .85em;
+}
+
+
+/* =========================================================
+   Quotes / images / tables
+   ========================================================= */
+
+.article-body blockquote {
+    margin: 30px 0;
+    padding: 20px 22px;
+    border-left: 3px solid var(--primary);
+    border-radius: 0 12px 12px 0;
+    background: rgba(110,224,255,.045);
+    color: var(--muted);
+}
+
+.article-body img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    margin: 28px auto;
+    border: 1px solid rgba(120,180,255,.11);
+    border-radius: 12px;
+    box-shadow: 0 16px 38px rgba(0,0,0,.20);
+}
+
+.article-body table {
+    width: 100%;
+    margin: 30px 0;
+    border-collapse: collapse;
+    overflow: hidden;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 12px;
+    font-size: .86rem;
+}
+
+.article-body th,
+.article-body td {
+    padding: 11px 13px;
+    border-bottom: 1px solid rgba(120,180,255,.08);
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-body th {
+    color: var(--text);
+    background: rgba(110,224,255,.045);
+}
+
+.article-body td {
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   TOC
+   ========================================================= */
+
+.article-toc {
+    padding: 17px;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 14px;
+    background: rgba(15,23,51,.58);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+    backdrop-filter: blur(12px);
+}
+
+.article-toc-title {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    margin-bottom: 11px;
+    color: var(--text);
+    font-size: .70rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.article-toc-title::before {
+    content: "";
+    width: 15px;
+    height: 2px;
+    border-radius: 999px;
+    background: var(--gradient-primary);
+}
+
+.article-toc nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.article-toc a {
+    padding: 7px 8px;
+    border-left: 1px solid transparent;
+    border-radius: 5px;
+    color: var(--muted);
+    font-size: .72rem;
+    line-height: 1.5;
+}
+
+.article-toc a:hover {
+    color: var(--primary);
+    background: rgba(110,224,255,.04);
+    border-left-color: var(--primary);
+}
+
+.article-toc a.toc-h3 {
+    padding-left: 18px;
+    font-size: .69rem;
+}
+
+
+/* =========================================================
+   Article CTA
+   ========================================================= */
+
+.article-sidebar-card,
+.article-bottom-cta {
+    border: 1px solid rgba(110,224,255,.11);
+    background:
+        linear-gradient(
+            135deg,
+            rgba(19,28,61,.94),
+            rgba(12,20,45,.90)
+        );
+}
+
+.article-sidebar-card {
+    margin-top: 16px;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+.article-sidebar-card h3 {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.03rem;
+}
+
+.article-sidebar-card p {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .77rem;
+    line-height: 1.7;
+}
+
+.article-sidebar-card .btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.article-bottom-cta {
+    margin-top: 50px;
+    padding: 29px;
+    border-radius: 17px;
+}
+
+.article-bottom-cta h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+    line-height: 1.2;
+}
+
+.article-bottom-cta p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: .87rem;
+    line-height: 1.7;
+}
+
+.article-bottom-cta .btn {
+    margin-top: 18px;
+}
+
+
+/* =========================================================
+   Related
+   ========================================================= */
+
+.related-articles {
+    margin-top: 60px;
+    padding-top: 38px;
+    border-top: 1px solid rgba(120,180,255,.09);
+}
+
+.related-articles h2 {
+    margin: 0 0 20px;
+    color: var(--text);
+    font-size: 1.45rem;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 13px;
+}
+
+.related-card {
+    display: block;
+    padding: 16px;
+    border: 1px solid rgba(120,180,255,.09);
+    border-radius: 13px;
+    background: rgba(15,23,51,.45);
+    transition: .25s ease;
+}
+
+.related-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(110,224,255,.22);
+}
+
+.related-card-category {
+    color: var(--primary);
+    font-size: .64rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.related-card h3 {
+    margin: 8px 0 0;
+    color: var(--text);
+    font-size: .9rem;
+    line-height: 1.4;
+}
+
+.related-card-meta {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .68rem;
+}
+
+
+/* =========================================================
+   Progress
+   ========================================================= */
+
+#readingProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    z-index: 5000;
+    background: var(--gradient-primary);
+    box-shadow: 0 0 12px rgba(79,195,255,.45);
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .blog-featured {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-featured-image {
+        aspect-ratio: 16 / 9;
+        min-height: 0;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .article-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .article-sidebar {
+        display: none;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .blog-hero {
+        padding: 65px 0 44px;
+    }
+
+    .blog-hero h1 {
+        font-size: 2.45rem;
+    }
+
+    .blog-toolbar {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "status"
+            "search"
+            "filters";
+    }
+
+    .blog-featured-body {
+        padding: 24px;
+    }
+
+    .blog-featured-body h2 {
+        font-size: 1.6rem;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-business-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+    }
+
+    .blog-business-cta .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .article-page {
+        padding: 35px 16px 65px;
+    }
+
+    .article-page h1 {
+        font-size: 2.15rem;
+    }
+
+    .article-shell {
+        margin-top: 35px;
+    }
+
+    .article-body {
+        font-size: .98rem;
+        line-height: 1.82;
+    }
+
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .blog-hero h1 {
+        font-size: 2.15rem;
+    }
+
+    .blog-featured-body {
+        padding: 21px;
+    }
+
+    .blog-featured-body h2 {
+        font-size: 1.45rem;
+    }
+
+    .blog-card-content {
+        padding: 18px;
+    }
+
+    .blog-business-cta {
+        padding: 22px 18px;
+    }
+
+    .article-page h1 {
+        font-size: 1.95rem;
+    }
+
+    .article-cover-v2 {
+        aspect-ratio: 16 / 10;
+        border-radius: 15px;
+    }
+
+    .article-actions {
+        gap: 6px;
+    }
+
+    .article-action {
+        padding: 6px 8px;
+        font-size: .67rem;
+    }
+
+    .article-body pre {
+        padding: 15px;
+    }
+
+    .article-body pre code {
+        font-size: .76rem;
+    }
+
+}
+    </style>
+
+
+        <meta name="author" content="Muhammad Ishaq">
+        <meta property="article:published_time"
+              content="2026-11-28T19:00:00.000Z">
+        <meta property="article:modified_time"
+              content="2026-11-28T19:00:00.000Z">
+        <meta property="article:section"
+              content="E-commerce">
+        <meta property="og:image:alt"
+              content="How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards">
+        <meta name="twitter:image:alt"
+              content="How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards">
+    
+</head>
+
+<body>
+
+    <div id="readingProgress"></div>
+
+    <div id="header"></div>
+
+
+    <main>
+
+        <div id="blogPost" class="container">
+
+        <article class="article-page">
+
+            <div class="article-top">
+
+                <a
+                    href="/blog/"
+                    class="article-back"
+                >
+                    ← Back to blog
+                </a>
+
+                <div class="article-category">
+                    E-commerce
+                </div>
+
+                <h1>
+                    How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards
+                </h1>
+
+                
+                            <p class="article-deck">
+                                Pakistani customers have more ways to pay online than ever. Learn how businesses can accept Raast, bank transfers, digital wallets and card payments through a website, choose a suitable payment provider, and build a secure checkout that automatically update...
+                            </p>
+                        
+
+                <div class="article-meta-v2">
+
+                    <span>
+                        By Muhammad Ishaq
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        November 29, 2026
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        20 min read
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="article-cover-v2">
+
+                <img
+                    src="/images/blogs/online-payment-integration-pakistan.webp"
+                    alt="How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards"
+                    fetchpriority="high"
+                    decoding="async"
+                >
+
+            </div>
+
+            <div class="article-shell">
+
+                <div class="article-main">
+
+                    <div class="article-actions">
+
+                        <span class="article-actions-label">
+                            Share
+                        </span>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="native"
+                        >
+                            Share
+                        </button>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="copy"
+                        >
+                            Copy link
+                        </button>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="linkedin"
+                        >
+                            LinkedIn
+                        </button>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="whatsapp"
+                        >
+                            WhatsApp
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="articleBody"
+                        class="article-body"
+                    >
+                        <p>A customer visits your online store, finds the product they want and reaches the checkout page. They are ready to buy, but the payment options do not match the way they prefer to pay. Perhaps they use a mobile wallet, want to pay through their bank, or expect a card payment option. They leave the checkout and the sale is lost.</p>
+
+<p>For Pakistani businesses selling online, accepting payments is no longer just about displaying a bank account number or offering Cash on Delivery. Customers use different digital payment channels, and a business needs a checkout process that can accept payments, verify transactions and update orders reliably.</p>
+
+<p>The State Bank of Pakistan's Payment Systems Quarterly Review for January–March 2026 recorded 3.4 billion digital payment transactions, representing 92% of formal retail payment volume. It also reported more than 2.6 million merchants onboarded or registered on Raast P2M. These figures show how widely digital payment infrastructure is expanding, although the 92% figure covers formal retail payment channels broadly—not just online shopping.</p>
+
+<p>The same review recorded 434.5 million account- and wallet-based online purchases during the quarter, alongside a separate 32.3 million card transactions at e-commerce platforms. The different payment channels matter when deciding which options your website should support.</p>
+
+<p>In this guide, we explain how to accept online payments in Pakistan using Raast, mobile wallets, bank payment gateways and cards; how to choose a provider; what a secure website integration should do; and when a custom Laravel or PHP integration makes sense.</p>
+
+<h2 id="1-why-pakistani-businesses-should-review-their-online-payment-options">1. Why Pakistani Businesses Should Review Their Online Payment Options</h2>
+
+<p>Digital payments are becoming a more important part of everyday commerce. A customer may already use a bank application or mobile wallet for bills, transfers and merchant payments. When that person shops online, a checkout that supports familiar payment methods can make the purchase process more convenient.</p>
+
+<p>For a business, digital payment acceptance can also improve operational visibility. Instead of manually checking bank transfers and asking customers to send screenshots, a properly integrated checkout can associate a verified payment with the correct order.</p>
+
+<p>That matters when you manage multiple orders, different products, promotional prices, refunds or a growing number of customers.</p>
+
+<h3 id="what-the-sbp-figures-actually-tell-us">What the SBP figures actually tell us</h3>
+
+<p>SBP's January–March 2026 review provides useful context:</p>
+
+<ul>
+  <li>Digital payment channels processed 3.4 billion transactions during the quarter.</li>
+  <li>Those channels accounted for 92% of formal retail payment volume.</li>
+  <li>Raast P2M had more than 2.6 million merchants onboarded or registered on its merchant alias service by quarter-end.</li>
+  <li>Account- and wallet-based online purchases reached 434.5 million during the quarter.</li>
+  <li>Card transactions at e-commerce platforms were reported separately at 32.3 million.</li>
+</ul>
+
+<p>These figures are not a prediction that every business will receive digital payments or that a particular checkout method will automatically increase sales. They do show why merchants should evaluate more than one payment option.</p>
+
+<p>Source: <a href="https://www.sbp.org.pk/psd/pdf/PS-Review-Q3FY26.pdf" target="_blank" rel="noopener noreferrer">State Bank of Pakistan — Payment Systems Quarterly Review, Q3 FY26</a>.</p>
+
+<h2 id="2-what-are-the-main-ways-to-accept-online-payments-in-pakistan">2. What Are the Main Ways to Accept Online Payments in Pakistan?</h2>
+
+<p>There is no single payment method that works best for every business. A fashion store, software company, wholesaler and local service provider may have very different payment requirements.</p>
+
+<p>Here are the main approaches worth evaluating.</p>
+
+<h3 id="option-1-raast-person-to-merchant-p2m">Option 1: Raast Person-to-Merchant (P2M)</h3>
+
+<p>Raast P2M is the merchant-payment service of the State Bank of Pakistan's instant payment system. It allows customers to pay businesses through supported payment channels and merchant services.</p>
+
+<p>SBP describes several payment acceptance methods, including:</p>
+
+<ul>
+  <li><strong>QR codes:</strong> Customers scan a supported merchant QR code to initiate a payment.</li>
+  <li><strong>Static QR:</strong> A reusable QR code associated with a merchant or payment destination.</li>
+  <li><strong>Dynamic QR:</strong> A QR code generated for a particular payment request, where supported by the provider.</li>
+  <li><strong>Merchant Alias:</strong> A merchant identifier or till code used to route a payment.</li>
+  <li><strong>IBAN:</strong> Payment through a merchant's bank account details.</li>
+  <li><strong>Request to Pay (RTP):</strong> A payment request initiated by the merchant or supported service provider.</li>
+</ul>
+
+<p>These capabilities are provided through participating banks and regulated payment service providers. The exact methods available to a merchant depend on the provider and its implementation.</p>
+
+<p>For an online store, the important question is not simply whether a QR image can be displayed on the checkout page. It is whether the selected provider can associate the payment with the correct order and supply a reliable confirmation mechanism.</p>
+
+<p>Read the <a href="https://www.sbp.org.pk/our-subsidiaries/raast/raast-person-to-merchant" target="_blank" rel="noopener noreferrer">official SBP Raast P2M information</a> to understand the merchant payment service and its supported modes.</p>
+
+<h3 id="option-2-mobile-wallet-payments">Option 2: Mobile wallet payments</h3>
+
+<p>Mobile wallets allow customers to authorize payments through a supported wallet application or payment flow.</p>
+
+<p>Depending on the acquiring provider and merchant eligibility, a website may be able to offer wallet payments through a hosted checkout, redirect or another supported integration.</p>
+
+<p>For an online business, wallet integration is useful when its target customers already use the supported wallet services and want a convenient way to complete a purchase without entering card details.</p>
+
+<p>Before selecting a wallet payment solution, ask the provider:</p>
+
+<ul>
+  <li>Does it support website checkout or only payment links and merchant applications?</li>
+  <li>Does it provide a test or sandbox environment?</li>
+  <li>How does the website receive payment confirmation?</li>
+  <li>Can refunds or reversals be handled through the integration?</li>
+  <li>What are the settlement arrangements and applicable charges?</li>
+</ul>
+
+<h3 id="option-3-card-payment-gateways">Option 3: Card payment gateways</h3>
+
+<p>A card gateway enables customers to pay using supported debit or credit cards during checkout. Depending on the provider, the supported card networks and merchant eligibility may vary.</p>
+
+<p>For businesses targeting customers who prefer card payments, a card gateway can be an important checkout option. It may also be relevant when selling to eligible international customers, depending on the provider's geographic coverage, merchant onboarding rules and currency support.</p>
+
+<p>Card payments usually involve more than adding a card form to a website. A business must choose an appropriate provider, complete merchant onboarding and implement the provider's supported checkout and transaction verification process.</p>
+
+<p>For many merchants, a provider-hosted payment page or approved tokenized checkout is preferable to collecting sensitive card information directly on their own server.</p>
+
+<h3 id="option-4-bank-transfer-and-payment-links">Option 4: Bank transfer and payment links</h3>
+
+<p>Bank transfers and payment links can be practical for businesses that receive orders through WhatsApp, social media, email, invoices or telephone enquiries.</p>
+
+<p>A payment link can direct the customer to a provider's payment page. The business then needs a reliable way to associate the resulting payment with the relevant customer or invoice.</p>
+
+<p>Manual bank transfers can also be useful in some business workflows, especially for quotations, wholesale orders and business-to-business payments. However, asking customers to upload a screenshot is not the same as verifying a payment.</p>
+
+<p>Your staff should verify the transaction through an authoritative bank or provider record before marking an order as paid.</p>
+
+<h2 id="3-raast-wallets-cards-or-bank-transfers-which-should-your-website-support">3. Raast, Wallets, Cards or Bank Transfers: Which Should Your Website Support?</h2>
+
+<p>The answer depends on your customer base, the type of products or services you sell, provider availability and your technical requirements.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Payment method</th>
+      <th>Potentially suitable for</th>
+      <th>Important consideration</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Raast P2M</strong></td>
+      <td>Businesses serving customers who use participating bank and wallet applications.</td>
+      <td>Confirm whether the provider supports the payment method and an order-linked confirmation flow for your website.</td>
+    </tr>
+    <tr>
+      <td><strong>Mobile wallets</strong></td>
+      <td>Online stores and service businesses whose customers prefer wallet payments.</td>
+      <td>Availability, onboarding, fees and callback functionality depend on the provider.</td>
+    </tr>
+    <tr>
+      <td><strong>Debit and credit cards</strong></td>
+      <td>E-commerce businesses, subscriptions and eligible international sales.</td>
+      <td>Check supported card networks, currencies, fees, dispute handling and merchant eligibility.</td>
+    </tr>
+    <tr>
+      <td><strong>Payment links</strong></td>
+      <td>Businesses accepting payments for quotations, invoices or orders received through messages.</td>
+      <td>Ensure every payment can be matched to the correct order or invoice.</td>
+    </tr>
+    <tr>
+      <td><strong>Manual bank transfer</strong></td>
+      <td>Wholesale orders, custom quotations and selected business-to-business transactions.</td>
+      <td>Payment verification and reconciliation may require additional manual work unless a supported integration is available.</td>
+    </tr>
+    <tr>
+      <td><strong>Cash on Delivery</strong></td>
+      <td>Businesses serving customers who still prefer to pay when receiving a parcel.</td>
+      <td>Maintain a separate fulfilment and courier reconciliation process.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A business does not necessarily need every payment method. Start with the options your customers actually use and your provider can support reliably.</p>
+
+<h2 id="4-how-to-choose-a-payment-gateway-or-raast-provider">4. How to Choose a Payment Gateway or Raast Provider</h2>
+
+<p>Choosing a payment provider is a business decision as well as a technical one. A low advertised fee is not enough to determine whether a service is right for your store.</p>
+
+<p>Before signing up, compare the following areas.</p>
+
+<h3 id="merchant-onboarding-and-eligibility">Merchant onboarding and eligibility</h3>
+
+<p>Ask whether the provider supports your business type, legal structure, products, sales locations and settlement account. The documents required for onboarding differ between providers and merchant categories.</p>
+
+<p>Some providers may ask for business identity or registration documents, bank account information, website details, product information, contact details and published business policies. Confirm the actual checklist directly with the provider rather than assuming one universal requirement.</p>
+
+<h3 id="integration-options">Integration options</h3>
+
+<p>Ask whether the provider offers:</p>
+
+<ul>
+  <li>A ready-made plugin for your e-commerce platform.</li>
+  <li>A hosted checkout page.</li>
+  <li>An API for a custom PHP or Laravel application.</li>
+  <li>Webhooks or server-to-server transaction notifications.</li>
+  <li>Sandbox credentials and test transactions.</li>
+  <li>Support for payment status checks and reconciliation.</li>
+</ul>
+
+<p>A provider that offers only a manual payment link may still suit a small business, but it may not satisfy a store that needs orders to update automatically.</p>
+
+<h3 id="fees-and-settlement">Fees and settlement</h3>
+
+<p>Ask for a written schedule of charges. Depending on the service, costs may include transaction fees, merchant service charges, setup fees, refund or reversal charges, taxes, settlement charges or other fees.</p>
+
+<p>Also confirm how often funds are settled, how failed transactions are handled, how disputes are managed and how the business can obtain transaction reports.</p>
+
+<p><strong>Important Raast pricing note:</strong> Do not assume an old promotional subsidy or merchant fee still applies. SBP's 2025 circular for the PKR 3.5 billion Raast P2M QR subsidy specified a transaction period ending on <strong>30 June 2026</strong>. That circular does not establish the charges applicable after that date. Request the latest fee schedule from your bank or payment provider before calculating your costs.</p>
+
+<p>See the <a href="https://www.sbp.org.pk/circulars/pspod-circular-no-03-of-2025" target="_blank" rel="noopener noreferrer">official SBP subsidy circular</a>.</p>
+
+<h3 id="customer-experience-and-support">Customer experience and support</h3>
+
+<p>A payment provider should offer a checkout flow that works on mobile devices and clearly communicates whether a transaction succeeded, failed or is still pending.</p>
+
+<p>Ask how to contact support when a payment is deducted but the website does not receive a confirmation. This is an important operational scenario, not an unusual technical detail.</p>
+
+<h2 id="5-how-to-add-online-payment-to-an-existing-website">5. How to Add Online Payment to an Existing Website</h2>
+
+<p>If your business already has a website, you may not need to rebuild the entire store to accept digital payments. The right approach depends on your platform and the payment options supported by your provider.</p>
+
+<h3 id="wordpress-and-woocommerce">WordPress and WooCommerce</h3>
+
+<p>For a WooCommerce store, first check whether your selected payment provider supplies a maintained plugin compatible with your WordPress and WooCommerce versions.</p>
+
+<p>Review the plugin's publisher, documentation, update history, supported payment methods and webhook behaviour. Test it on a staging site before using it for real orders.</p>
+
+<h3 id="shopify-or-another-hosted-e-commerce-platform">Shopify or another hosted e-commerce platform</h3>
+
+<p>On a hosted platform, check the payment providers and integrations officially supported for your store's country and business account. Some platforms restrict payment options by merchant location, business type or plan.</p>
+
+<p>Do not assume that a gateway available in another country is automatically available to a Pakistan-based merchant.</p>
+
+<h3 id="custom-php-or-laravel-website">Custom PHP or Laravel website</h3>
+
+<p>A custom application can integrate with a payment provider through its documented API, checkout flow and webhook system, provided the merchant is eligible and has access to the relevant service.</p>
+
+<p>This approach is useful when your store needs custom order rules, multiple payment methods, inventory synchronization, invoice generation or integration with an existing business management system.</p>
+
+<p>For an existing website, begin by mapping its order process. Identify where orders are created, when stock is reserved, how payment status is stored and what should happen after a successful or failed payment. That will determine how the integration should work.</p>
+
+<h2 id="6-what-a-secure-payment-integration-should-do">6. What a Secure Payment Integration Should Do</h2>
+
+<p>A payment integration is not complete simply because a customer can reach a payment page. Your website must also verify the result and keep its order records accurate.</p>
+
+<p>Consider a customer purchasing a product from a Laravel-powered online store.</p>
+
+<ol>
+  <li><strong>Create the order:</strong> The website validates the cart and creates the order with a pending-payment status.</li>
+  <li><strong>Create a payment record:</strong> The system saves the order reference, amount, currency, payment provider and transaction attempt.</li>
+  <li><strong>Initiate payment:</strong> The backend communicates with the provider using its documented and authenticated integration method.</li>
+  <li><strong>Send the customer to checkout:</strong> The customer completes the payment through the supported provider experience, QR payment or other approved method.</li>
+  <li><strong>Receive the result:</strong> The provider returns a server notification or webhook where the service supports it.</li>
+  <li><strong>Verify the transaction:</strong> The application validates the notification using the provider's required signature, hash, authentication or transaction-status procedure.</li>
+  <li><strong>Update the order:</strong> Only after successful verification does the system mark the payment as paid and continue the order workflow.</li>
+  <li><strong>Reconcile records:</strong> The business can compare its transactions with provider reports and settlement records.</li>
+</ol>
+
+<p>The exact API and verification procedure differ between providers. Developers must follow the current integration documentation rather than assuming every gateway uses the same callback format.</p>
+
+<h3 id="never-trust-the-browser-redirect-alone">Never trust the browser redirect alone</h3>
+
+<p>A common implementation mistake is marking an order as paid simply because the customer returns to a success URL.</p>
+
+<p>A browser redirect is not sufficient proof of payment. The customer may close the browser, network connectivity may fail, a request may be modified or the return page may load before the payment result is fully confirmed.</p>
+
+<p>Use the provider's documented server-side verification mechanism and confirm that the transaction matches the expected order, amount and currency before updating the order status.</p>
+
+<h3 id="prevent-duplicate-payments-and-duplicate-updates">Prevent duplicate payments and duplicate updates</h3>
+
+<p>Payment providers may retry notifications when your website does not respond successfully. Customers may also refresh pages or repeat a payment attempt.</p>
+
+<p>Your application should handle repeated notifications safely. A verified transaction should not create duplicate orders, deduct stock twice or send repeated fulfilment instructions.</p>
+
+<h3 id="keep-payment-credentials-secure">Keep payment credentials secure</h3>
+
+<p>API secrets and private credentials belong on the server, not in publicly accessible JavaScript or browser source code. Do not store sensitive card details unnecessarily. Prefer the provider's hosted checkout or approved tokenization approach when available.</p>
+
+<h2 id="7-an-example-connecting-a-payment-to-a-laravel-order">7. An Example: Connecting a Payment to a Laravel Order</h2>
+
+<p>Suppose an online store sells clothing and accessories. A customer selects two products, enters a delivery address and chooses a digital payment method.</p>
+
+<p>A sensible application workflow could look like this:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Stage</th>
+      <th>Order status</th>
+      <th>Application action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Checkout submitted</td>
+      <td>Pending Payment</td>
+      <td>Validate products, quantities, prices and available stock.</td>
+    </tr>
+    <tr>
+      <td>Payment initiated</td>
+      <td>Payment Processing</td>
+      <td>Save the payment attempt and communicate with the provider.</td>
+    </tr>
+    <tr>
+      <td>Customer completes payment</td>
+      <td>Awaiting Verification</td>
+      <td>Wait for the provider's verified response.</td>
+    </tr>
+    <tr>
+      <td>Payment confirmed</td>
+      <td>Paid / Confirmed</td>
+      <td>Update payment records and continue fulfilment.</td>
+    </tr>
+    <tr>
+      <td>Payment fails</td>
+      <td>Payment Failed</td>
+      <td>Keep an accurate failure record and offer a safe retry where appropriate.</td>
+    </tr>
+    <tr>
+      <td>Customer closes checkout</td>
+      <td>Pending / Expired</td>
+      <td>Apply the configured expiry and stock-release rules.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>A Laravel implementation might use separate records for orders and payment attempts, queued notifications for non-critical work, and a dedicated webhook endpoint for provider notifications.</p>
+
+<p>For example, an order can have more than one payment attempt if the first attempt fails and the customer tries another method. Keeping the order and payment records separate makes this process easier to audit.</p>
+
+<p>For businesses with several payment providers, a consistent internal payment interface can also help avoid writing unrelated order logic for every gateway.</p>
+
+<h2 id="8-seven-payment-integration-mistakes-that-cause-problems">8. Seven Payment Integration Mistakes That Cause Problems</h2>
+
+<h3 id="1-showing-a-qr-code-without-a-reliable-payment-matching-process">1. Showing a QR code without a reliable payment-matching process</h3>
+
+<p>A reusable QR code may be enough for a physical counter or a simple manual workflow. But an online store needs to identify which customer and order a payment belongs to. Use a provider-supported payment request or verification flow when available.</p>
+
+<h3 id="2-treating-an-uploaded-payment-screenshot-as-confirmation">2. Treating an uploaded payment screenshot as confirmation</h3>
+
+<p>Screenshots can be edited, reused or submitted for the wrong transaction. Verify payment through the bank or provider's authoritative records before confirming an order.</p>
+
+<h3 id="3-marking-an-order-as-paid-from-a-success-page-url">3. Marking an order as paid from a success-page URL</h3>
+
+<p>A redirect is not a substitute for transaction verification. Confirm the payment on the server through the provider's documented method.</p>
+
+<h3 id="4-ignoring-failed-cancelled-and-pending-payments">4. Ignoring failed, cancelled and pending payments</h3>
+
+<p>Your system should record unsuccessful attempts and explain what the customer can do next. Do not leave orders in a confusing state indefinitely.</p>
+
+<h3 id="5-testing-only-successful-transactions">5. Testing only successful transactions</h3>
+
+<p>Test failed payments, cancelled checkouts, timeouts, repeated notifications, duplicate requests, refunds and cases where the customer pays but the browser does not return to your website.</p>
+
+<h3 id="6-forgetting-reconciliation">6. Forgetting reconciliation</h3>
+
+<p>The amount recorded in your website should be compared with provider transaction reports and settlement records. A successful application notification and an actual settlement are related but distinct operational events.</p>
+
+<h3 id="7-making-checkout-difficult-on-mobile">7. Making checkout difficult on mobile</h3>
+
+<p>Customers should be able to understand the total amount, choose a payment method and complete the transaction without unnecessary steps. Keep error messages understandable and provide a clear route back to the order when payment fails.</p>
+
+<h2 id="9-what-should-you-prepare-before-applying-for-a-payment-provider">9. What Should You Prepare Before Applying for a Payment Provider?</h2>
+
+<p>Merchant onboarding processes differ, but a business can prepare some information in advance to avoid unnecessary delays.</p>
+
+<ul>
+  <li>Business and owner identity details.</li>
+  <li>Business or registration documents where applicable.</li>
+  <li>A bank account and settlement information accepted by the provider.</li>
+  <li>A working website or a clear description of the planned business.</li>
+  <li>Product or service descriptions and pricing.</li>
+  <li>Business contact information and customer support details.</li>
+  <li>Delivery, return, refund and cancellation policies relevant to the business.</li>
+  <li>Privacy policy and terms of service.</li>
+  <li>An estimate of expected transaction volume and average order value, if requested.</li>
+</ul>
+
+<p>These are preparation suggestions, not a universal regulatory checklist. Your bank or payment provider decides which documents and due-diligence steps apply to your business.</p>
+
+<p>For Raast, SBP explains that merchants can enable payment acceptance through their respective banks or payment service providers. It separately directs banks, EMIs and payment providers seeking technical integration with Raast to contact SBP for the relevant onboarding process.</p>
+
+<p>In other words, a merchant normally approaches its bank or payment provider for access. A website developer builds the supported merchant integration; the developer does not become a Raast participant simply by writing an API connection.</p>
+
+<p>Read <a href="https://www.sbp.org.pk/our-subsidiaries/raast/join-raast" target="_blank" rel="noopener noreferrer">SBP's guidance for businesses and merchants joining Raast</a>.</p>
+
+<h2 id="10-how-to-know-whether-your-business-needs-a-custom-payment-integration">10. How to Know Whether Your Business Needs a Custom Payment Integration</h2>
+
+<p>Not every business needs a fully custom payment system. A hosted checkout, payment link or maintained e-commerce plugin may be enough for a straightforward store.</p>
+
+<p>Custom development becomes worth considering when the payment process must connect with other business operations.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Business requirement</th>
+      <th>Possible solution</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>You need to accept payments on a basic website.</td>
+      <td>Evaluate a provider-hosted checkout or payment link.</td>
+    </tr>
+    <tr>
+      <td>You operate a WooCommerce store.</td>
+      <td>Check for a suitable, maintained provider plugin.</td>
+    </tr>
+    <tr>
+      <td>You use a custom PHP or Laravel store.</td>
+      <td>Integrate the provider's supported API and transaction verification flow.</td>
+    </tr>
+    <tr>
+      <td>You need payment status connected to inventory and fulfilment.</td>
+      <td>Connect checkout events with order and inventory workflows.</td>
+    </tr>
+    <tr>
+      <td>You receive payments through several channels.</td>
+      <td>Consider a centralized payment and reconciliation dashboard.</td>
+    </tr>
+    <tr>
+      <td>You manage quotations, invoices or B2B orders.</td>
+      <td>Consider payment links or a custom invoice-payment workflow where supported.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The best solution is the simplest one that reliably meets your actual requirements. Custom software should solve a real limitation, not add unnecessary complexity.</p>
+
+<h2 id="11-how-lishaq-solutions-can-help">11. How Lishaq Solutions Can Help</h2>
+
+<p>Adding a payment option to a website is only one part of the job. The integration should fit the way your business creates orders, manages customers, handles inventory and records transactions.</p>
+
+<p><strong>Lishaq Solutions</strong> develops custom e-commerce websites and Laravel/PHP business applications. Depending on your provider, merchant eligibility and technical requirements, we can help plan and build:</p>
+
+<ul>
+  <li>Payment gateway integration for supported local and international providers.</li>
+  <li>Raast or wallet payment workflows through a provider's supported merchant integration.</li>
+  <li>Custom checkout systems for Laravel and PHP applications.</li>
+  <li>Order and payment status synchronization.</li>
+  <li>Payment transaction history and reconciliation dashboards.</li>
+  <li>Inventory and fulfilment updates linked to verified payments.</li>
+  <li>Payment failure handling and customer-friendly retry workflows.</li>
+</ul>
+
+<p>Explore our <a href="/services/ecommerce-development/">custom e-commerce development service</a> and <a href="/services/laravel-development/">Laravel development service</a>.</p>
+
+<p>We are a software development provider, not a bank, payment gateway or SBP-regulated payment institution. Merchant approval, payment processing, settlement, provider fees and access to payment rails are handled by the relevant bank or regulated provider. We build the website-side integration when the provider supports the required access.</p>
+
+<p><strong>Planning to accept online payments on your website?</strong> <a href="/contact/">Contact Lishaq Solutions</a> and tell us which platform you use, which payment methods you want to offer and whether you need a new checkout or an integration with an existing system. We can help assess the technical work and identify the information you'll need from your payment provider.</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<h3 id="how-can-i-accept-online-payments-in-pakistan">How can I accept online payments in Pakistan?</h3>
+
+<p>You can explore payment gateways, mobile wallet integrations, Raast P2M through a participating bank or payment provider, and payment links. The available options depend on your business eligibility, location, provider support and website platform.</p>
+
+<h3 id="can-i-accept-raast-payments-on-my-website">Can I accept Raast payments on my website?</h3>
+
+<p>Raast P2M supports merchant payment modes such as QR codes, merchant aliases, IBAN and Request to Pay. To use these on a website, ask your bank or payment provider which online merchant integration and payment-confirmation features it supports. A QR image alone does not automatically provide order-level verification.</p>
+
+<h3 id="can-a-laravel-website-integrate-with-a-payment-gateway">Can a Laravel website integrate with a payment gateway?</h3>
+
+<p>Yes. A Laravel application can integrate with a provider's documented API, hosted checkout or other supported payment flow. The implementation should verify transaction results on the server and update the order only after successful verification.</p>
+
+<h3 id="is-raast-the-same-as-a-card-payment-gateway">Is Raast the same as a card payment gateway?</h3>
+
+<p>No. Raast P2M is an account-based merchant payment service within Pakistan's instant payment system. A card gateway processes supported debit or credit card payments. They are different payment methods and may be offered through different providers or integration arrangements.</p>
+
+<h3 id="are-raast-payments-free-for-businesses">Are Raast payments free for businesses?</h3>
+
+<p>Do not assume that every merchant service is free. Merchant fees and service charges depend on current provider terms. The SBP subsidy circular for Raast P2M QR transactions specified a period ending on 30 June 2026, so businesses should request current written pricing from their bank or payment provider.</p>
+
+<h3 id="can-i-accept-both-cash-on-delivery-and-online-payments">Can I accept both Cash on Delivery and online payments?</h3>
+
+<p>Yes. An online store can offer several payment methods if its platform, provider and business setup support them. Make sure that each payment method creates a clear order status and that COD orders follow a separate fulfilment and reconciliation process.</p>
+
+<h3 id="do-i-need-a-payment-gateway-to-accept-bank-transfers">Do I need a payment gateway to accept bank transfers?</h3>
+
+<p>Not necessarily. A business may accept manual transfers using its bank details, but verifying each payment and matching it to an order can require staff work. A provider-supported payment request or integration may make confirmation and reconciliation more structured.</p>
+
+<h3 id="how-much-does-payment-gateway-integration-cost-in-pakistan">How much does payment gateway integration cost in Pakistan?</h3>
+
+<p>There is no universal price. Costs depend on the payment provider, merchant fees, integration method, number of payment methods, website platform and custom business requirements. Request the current provider fee schedule and a separate development estimate before proceeding.</p>
+
+<h3 id="can-an-existing-website-be-upgraded-to-accept-online-payments">Can an existing website be upgraded to accept online payments?</h3>
+
+<p>Often, yes. The work depends on how the current website is built and whether a compatible plugin, hosted checkout or API is available. The existing order process should be reviewed before adding payment functionality.</p>
+
+<h3 id="what-happens-if-a-customer-pays-but-the-website-still-shows-payment-pending">What happens if a customer pays but the website still shows payment pending?</h3>
+
+<p>This can happen when a browser closes, a network request fails or a provider notification is delayed. A well-designed integration should support server-side payment verification, safe retries and a way to reconcile the transaction with the provider's records before changing the order status.</p>
+
+<h2 id="official-sources-and-further-reading">Official Sources and Further Reading</h2>
+
+<ul>
+  <li><a href="https://www.sbp.org.pk/psd/pdf/PS-Review-Q3FY26.pdf" target="_blank" rel="noopener noreferrer">State Bank of Pakistan — Payment Systems Quarterly Review, Q3 FY26 (January–March 2026)</a></li>
+  <li><a href="https://www.sbp.org.pk/our-subsidiaries/raast/raast-person-to-merchant" target="_blank" rel="noopener noreferrer">State Bank of Pakistan — Raast Person-to-Merchant (P2M)</a></li>
+  <li><a href="https://www.sbp.org.pk/our-subsidiaries/raast/join-raast" target="_blank" rel="noopener noreferrer">State Bank of Pakistan — Joining Raast as a Business or Merchant</a></li>
+  <li><a href="https://www.sbp.org.pk/circulars/pspod-circular-no-04-of-2023" target="_blank" rel="noopener noreferrer">State Bank of Pakistan — Launch of Raast Person-to-Merchant Service</a></li>
+  <li><a href="https://www.sbp.org.pk/circulars/pspod-circular-no-03-of-2025" target="_blank" rel="noopener noreferrer">State Bank of Pakistan — Raast P2M QR Subsidy Circular (September 2025)</a></li>
+</ul>
+                    </div>
+
+                    <div class="article-bottom-cta">
+
+                        <h2>
+                            Need something similar built?
+                        </h2>
+
+                        <p>
+                            We help businesses build
+                            reliable websites, dashboards,
+                            automation, APIs and custom
+                            software systems.
+                        </p>
+
+                        <a
+                            href="/contact/"
+                            class="btn btn-primary"
+                        >
+                            Discuss your project
+                            <span aria-hidden="true">
+                                →
+                            </span>
+                        </a>
+
+                    </div>
+
+                    
+        <section class="related-articles">
+            <h2>Related articles</h2>
+
+            <div class="related-grid">
+
+                
+                    <a
+                        href="/blog/reduce-cod-returns-pakistan/"
+                        class="related-card"
+                    >
+
+                        <div class="related-card-category">
+                            E-commerce
+                        </div>
+
+                        <h3>
+                            COD Returns in Pakistan: How to Reduce RTO in 2026
+                        </h3>
+
+                        <div class="related-card-meta">
+                            November 8, 2026
+                        </div>
+
+                    </a>
+                
+                    <a
+                        href="/blog/whatsapp-business-api-pakistan-2026/"
+                        class="related-card"
+                    >
+
+                        <div class="related-card-category">
+                            API Integration
+                        </div>
+
+                        <h3>
+                            WhatsApp Business API Pakistan: 2026 Costs &amp; Store Integration
+                        </h3>
+
+                        <div class="related-card-meta">
+                            November 2, 2026
+                        </div>
+
+                    </a>
+                
+                    <a
+                        href="/blog/ai-business-agents-muse-2026/"
+                        class="related-card"
+                    >
+
+                        <div class="related-card-category">
+                            AI Automation
+                        </div>
+
+                        <h3>
+                            AI Agents for Small Business in 2026: Meta’s Muse, Chatbots &amp; Business Data Integration (Lishaq Solutions)
+                        </h3>
+
+                        <div class="related-card-meta">
+                            November 1, 2026
+                        </div>
+
+                    </a>
+                
+
+            </div>
+        </section>
+    
+
+                </div>
+
+                <aside class="article-sidebar">
+
+                    <div class="article-sidebar-inner">
+
+                        <div class="article-toc">
+
+                            <div class="article-toc-title">
+                                Table of contents
+                            </div>
+
+                            <nav
+                                id="articleToc"
+                                aria-label="Table of contents"
+                            ></nav>
+
+                        </div>
+
+                        <div class="article-sidebar-card">
+
+                            <h3>
+                                Have a similar problem?
+                            </h3>
+
+                            <p>
+                                Let us turn your
+                                technical challenge
+                                into reliable software.
+                            </p>
+
+                            <a
+                                href="/contact/"
+                                class="btn btn-primary"
+                            >
+                                Start a conversation
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </article>
+    
+</div>
+</main>
+
+
+    <div id="footer"></div>
+
+
+    <script src="/js/components.js"></script>
+    <script src="/js/config.js"></script>
+    <script src="/js/dynamic.js"></script>
+    <script src="/js/main.min.js"></script>
+
+    <!-- Shared blog data/cache layer -->
+    <script src="/js/blog-data.js"></script>
+
+    <!-- Article loader -->
+    <script src="/js/blog-article.js"></script>
+
+<script>
+window.CURRENT_BLOG = {"slug":"online-payment-integration-pakistan","title":"How to Accept Online Payments in Pakistan (2026): Raast, Wallets \u0026 Cards","excerpt":"Pakistani customers have more ways to pay online than ever. Learn how businesses can accept Raast, bank transfers, digital wallets and card payments through a website, choose a suitable payment provider, and build a secure checkout that automatically updates orders.","content":"\u003cp\u003eA customer visits your online store, finds the product they want and reaches the checkout page. They are ready to buy, but the payment options do not match the way they prefer to pay. Perhaps they use a mobile wallet, want to pay through their bank, or expect a card payment option. They leave the checkout and the sale is lost.\u003c/p\u003e\n\n\u003cp\u003eFor Pakistani businesses selling online, accepting payments is no longer just about displaying a bank account number or offering Cash on Delivery. Customers use different digital payment channels, and a business needs a checkout process that can accept payments, verify transactions and update orders reliably.\u003c/p\u003e\n\n\u003cp\u003eThe State Bank of Pakistan's Payment Systems Quarterly Review for January–March 2026 recorded 3.4 billion digital payment transactions, representing 92% of formal retail payment volume. It also reported more than 2.6 million merchants onboarded or registered on Raast P2M. These figures show how widely digital payment infrastructure is expanding, although the 92% figure covers formal retail payment channels broadly—not just online shopping.\u003c/p\u003e\n\n\u003cp\u003eThe same review recorded 434.5 million account- and wallet-based online purchases during the quarter, alongside a separate 32.3 million card transactions at e-commerce platforms. The different payment channels matter when deciding which options your website should support.\u003c/p\u003e\n\n\u003cp\u003eIn this guide, we explain how to accept online payments in Pakistan using Raast, mobile wallets, bank payment gateways and cards; how to choose a provider; what a secure website integration should do; and when a custom Laravel or PHP integration makes sense.\u003c/p\u003e\n\n\u003ch2\u003e1. Why Pakistani Businesses Should Review Their Online Payment Options\u003c/h2\u003e\n\n\u003cp\u003eDigital payments are becoming a more important part of everyday commerce. A customer may already use a bank application or mobile wallet for bills, transfers and merchant payments. When that person shops online, a checkout that supports familiar payment methods can make the purchase process more convenient.\u003c/p\u003e\n\n\u003cp\u003eFor a business, digital payment acceptance can also improve operational visibility. Instead of manually checking bank transfers and asking customers to send screenshots, a properly integrated checkout can associate a verified payment with the correct order.\u003c/p\u003e\n\n\u003cp\u003eThat matters when you manage multiple orders, different products, promotional prices, refunds or a growing number of customers.\u003c/p\u003e\n\n\u003ch3\u003eWhat the SBP figures actually tell us\u003c/h3\u003e\n\n\u003cp\u003eSBP's January–March 2026 review provides useful context:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eDigital payment channels processed 3.4 billion transactions during the quarter.\u003c/li\u003e\n  \u003cli\u003eThose channels accounted for 92% of formal retail payment volume.\u003c/li\u003e\n  \u003cli\u003eRaast P2M had more than 2.6 million merchants onboarded or registered on its merchant alias service by quarter-end.\u003c/li\u003e\n  \u003cli\u003eAccount- and wallet-based online purchases reached 434.5 million during the quarter.\u003c/li\u003e\n  \u003cli\u003eCard transactions at e-commerce platforms were reported separately at 32.3 million.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eThese figures are not a prediction that every business will receive digital payments or that a particular checkout method will automatically increase sales. They do show why merchants should evaluate more than one payment option.\u003c/p\u003e\n\n\u003cp\u003eSource: \u003ca href=\"https://www.sbp.org.pk/psd/pdf/PS-Review-Q3FY26.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eState Bank of Pakistan — Payment Systems Quarterly Review, Q3 FY26\u003c/a\u003e.\u003c/p\u003e\n\n\u003ch2\u003e2. What Are the Main Ways to Accept Online Payments in Pakistan?\u003c/h2\u003e\n\n\u003cp\u003eThere is no single payment method that works best for every business. A fashion store, software company, wholesaler and local service provider may have very different payment requirements.\u003c/p\u003e\n\n\u003cp\u003eHere are the main approaches worth evaluating.\u003c/p\u003e\n\n\u003ch3\u003eOption 1: Raast Person-to-Merchant (P2M)\u003c/h3\u003e\n\n\u003cp\u003eRaast P2M is the merchant-payment service of the State Bank of Pakistan's instant payment system. It allows customers to pay businesses through supported payment channels and merchant services.\u003c/p\u003e\n\n\u003cp\u003eSBP describes several payment acceptance methods, including:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003e\u003cstrong\u003eQR codes:\u003c/strong\u003e Customers scan a supported merchant QR code to initiate a payment.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eStatic QR:\u003c/strong\u003e A reusable QR code associated with a merchant or payment destination.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eDynamic QR:\u003c/strong\u003e A QR code generated for a particular payment request, where supported by the provider.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eMerchant Alias:\u003c/strong\u003e A merchant identifier or till code used to route a payment.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eIBAN:\u003c/strong\u003e Payment through a merchant's bank account details.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eRequest to Pay (RTP):\u003c/strong\u003e A payment request initiated by the merchant or supported service provider.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eThese capabilities are provided through participating banks and regulated payment service providers. The exact methods available to a merchant depend on the provider and its implementation.\u003c/p\u003e\n\n\u003cp\u003eFor an online store, the important question is not simply whether a QR image can be displayed on the checkout page. It is whether the selected provider can associate the payment with the correct order and supply a reliable confirmation mechanism.\u003c/p\u003e\n\n\u003cp\u003eRead the \u003ca href=\"https://www.sbp.org.pk/our-subsidiaries/raast/raast-person-to-merchant\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eofficial SBP Raast P2M information\u003c/a\u003e to understand the merchant payment service and its supported modes.\u003c/p\u003e\n\n\u003ch3\u003eOption 2: Mobile wallet payments\u003c/h3\u003e\n\n\u003cp\u003eMobile wallets allow customers to authorize payments through a supported wallet application or payment flow.\u003c/p\u003e\n\n\u003cp\u003eDepending on the acquiring provider and merchant eligibility, a website may be able to offer wallet payments through a hosted checkout, redirect or another supported integration.\u003c/p\u003e\n\n\u003cp\u003eFor an online business, wallet integration is useful when its target customers already use the supported wallet services and want a convenient way to complete a purchase without entering card details.\u003c/p\u003e\n\n\u003cp\u003eBefore selecting a wallet payment solution, ask the provider:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eDoes it support website checkout or only payment links and merchant applications?\u003c/li\u003e\n  \u003cli\u003eDoes it provide a test or sandbox environment?\u003c/li\u003e\n  \u003cli\u003eHow does the website receive payment confirmation?\u003c/li\u003e\n  \u003cli\u003eCan refunds or reversals be handled through the integration?\u003c/li\u003e\n  \u003cli\u003eWhat are the settlement arrangements and applicable charges?\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003ch3\u003eOption 3: Card payment gateways\u003c/h3\u003e\n\n\u003cp\u003eA card gateway enables customers to pay using supported debit or credit cards during checkout. Depending on the provider, the supported card networks and merchant eligibility may vary.\u003c/p\u003e\n\n\u003cp\u003eFor businesses targeting customers who prefer card payments, a card gateway can be an important checkout option. It may also be relevant when selling to eligible international customers, depending on the provider's geographic coverage, merchant onboarding rules and currency support.\u003c/p\u003e\n\n\u003cp\u003eCard payments usually involve more than adding a card form to a website. A business must choose an appropriate provider, complete merchant onboarding and implement the provider's supported checkout and transaction verification process.\u003c/p\u003e\n\n\u003cp\u003eFor many merchants, a provider-hosted payment page or approved tokenized checkout is preferable to collecting sensitive card information directly on their own server.\u003c/p\u003e\n\n\u003ch3\u003eOption 4: Bank transfer and payment links\u003c/h3\u003e\n\n\u003cp\u003eBank transfers and payment links can be practical for businesses that receive orders through WhatsApp, social media, email, invoices or telephone enquiries.\u003c/p\u003e\n\n\u003cp\u003eA payment link can direct the customer to a provider's payment page. The business then needs a reliable way to associate the resulting payment with the relevant customer or invoice.\u003c/p\u003e\n\n\u003cp\u003eManual bank transfers can also be useful in some business workflows, especially for quotations, wholesale orders and business-to-business payments. However, asking customers to upload a screenshot is not the same as verifying a payment.\u003c/p\u003e\n\n\u003cp\u003eYour staff should verify the transaction through an authoritative bank or provider record before marking an order as paid.\u003c/p\u003e\n\n\u003ch2\u003e3. Raast, Wallets, Cards or Bank Transfers: Which Should Your Website Support?\u003c/h2\u003e\n\n\u003cp\u003eThe answer depends on your customer base, the type of products or services you sell, provider availability and your technical requirements.\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003ePayment method\u003c/th\u003e\n      \u003cth\u003ePotentially suitable for\u003c/th\u003e\n      \u003cth\u003eImportant consideration\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eRaast P2M\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eBusinesses serving customers who use participating bank and wallet applications.\u003c/td\u003e\n      \u003ctd\u003eConfirm whether the provider supports the payment method and an order-linked confirmation flow for your website.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eMobile wallets\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eOnline stores and service businesses whose customers prefer wallet payments.\u003c/td\u003e\n      \u003ctd\u003eAvailability, onboarding, fees and callback functionality depend on the provider.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eDebit and credit cards\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eE-commerce businesses, subscriptions and eligible international sales.\u003c/td\u003e\n      \u003ctd\u003eCheck supported card networks, currencies, fees, dispute handling and merchant eligibility.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003ePayment links\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eBusinesses accepting payments for quotations, invoices or orders received through messages.\u003c/td\u003e\n      \u003ctd\u003eEnsure every payment can be matched to the correct order or invoice.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eManual bank transfer\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eWholesale orders, custom quotations and selected business-to-business transactions.\u003c/td\u003e\n      \u003ctd\u003ePayment verification and reconciliation may require additional manual work unless a supported integration is available.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eCash on Delivery\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eBusinesses serving customers who still prefer to pay when receiving a parcel.\u003c/td\u003e\n      \u003ctd\u003eMaintain a separate fulfilment and courier reconciliation process.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eA business does not necessarily need every payment method. Start with the options your customers actually use and your provider can support reliably.\u003c/p\u003e\n\n\u003ch2\u003e4. How to Choose a Payment Gateway or Raast Provider\u003c/h2\u003e\n\n\u003cp\u003eChoosing a payment provider is a business decision as well as a technical one. A low advertised fee is not enough to determine whether a service is right for your store.\u003c/p\u003e\n\n\u003cp\u003eBefore signing up, compare the following areas.\u003c/p\u003e\n\n\u003ch3\u003eMerchant onboarding and eligibility\u003c/h3\u003e\n\n\u003cp\u003eAsk whether the provider supports your business type, legal structure, products, sales locations and settlement account. The documents required for onboarding differ between providers and merchant categories.\u003c/p\u003e\n\n\u003cp\u003eSome providers may ask for business identity or registration documents, bank account information, website details, product information, contact details and published business policies. Confirm the actual checklist directly with the provider rather than assuming one universal requirement.\u003c/p\u003e\n\n\u003ch3\u003eIntegration options\u003c/h3\u003e\n\n\u003cp\u003eAsk whether the provider offers:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eA ready-made plugin for your e-commerce platform.\u003c/li\u003e\n  \u003cli\u003eA hosted checkout page.\u003c/li\u003e\n  \u003cli\u003eAn API for a custom PHP or Laravel application.\u003c/li\u003e\n  \u003cli\u003eWebhooks or server-to-server transaction notifications.\u003c/li\u003e\n  \u003cli\u003eSandbox credentials and test transactions.\u003c/li\u003e\n  \u003cli\u003eSupport for payment status checks and reconciliation.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eA provider that offers only a manual payment link may still suit a small business, but it may not satisfy a store that needs orders to update automatically.\u003c/p\u003e\n\n\u003ch3\u003eFees and settlement\u003c/h3\u003e\n\n\u003cp\u003eAsk for a written schedule of charges. Depending on the service, costs may include transaction fees, merchant service charges, setup fees, refund or reversal charges, taxes, settlement charges or other fees.\u003c/p\u003e\n\n\u003cp\u003eAlso confirm how often funds are settled, how failed transactions are handled, how disputes are managed and how the business can obtain transaction reports.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eImportant Raast pricing note:\u003c/strong\u003e Do not assume an old promotional subsidy or merchant fee still applies. SBP's 2025 circular for the PKR 3.5 billion Raast P2M QR subsidy specified a transaction period ending on \u003cstrong\u003e30 June 2026\u003c/strong\u003e. That circular does not establish the charges applicable after that date. Request the latest fee schedule from your bank or payment provider before calculating your costs.\u003c/p\u003e\n\n\u003cp\u003eSee the \u003ca href=\"https://www.sbp.org.pk/circulars/pspod-circular-no-03-of-2025\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eofficial SBP subsidy circular\u003c/a\u003e.\u003c/p\u003e\n\n\u003ch3\u003eCustomer experience and support\u003c/h3\u003e\n\n\u003cp\u003eA payment provider should offer a checkout flow that works on mobile devices and clearly communicates whether a transaction succeeded, failed or is still pending.\u003c/p\u003e\n\n\u003cp\u003eAsk how to contact support when a payment is deducted but the website does not receive a confirmation. This is an important operational scenario, not an unusual technical detail.\u003c/p\u003e\n\n\u003ch2\u003e5. How to Add Online Payment to an Existing Website\u003c/h2\u003e\n\n\u003cp\u003eIf your business already has a website, you may not need to rebuild the entire store to accept digital payments. The right approach depends on your platform and the payment options supported by your provider.\u003c/p\u003e\n\n\u003ch3\u003eWordPress and WooCommerce\u003c/h3\u003e\n\n\u003cp\u003eFor a WooCommerce store, first check whether your selected payment provider supplies a maintained plugin compatible with your WordPress and WooCommerce versions.\u003c/p\u003e\n\n\u003cp\u003eReview the plugin's publisher, documentation, update history, supported payment methods and webhook behaviour. Test it on a staging site before using it for real orders.\u003c/p\u003e\n\n\u003ch3\u003eShopify or another hosted e-commerce platform\u003c/h3\u003e\n\n\u003cp\u003eOn a hosted platform, check the payment providers and integrations officially supported for your store's country and business account. Some platforms restrict payment options by merchant location, business type or plan.\u003c/p\u003e\n\n\u003cp\u003eDo not assume that a gateway available in another country is automatically available to a Pakistan-based merchant.\u003c/p\u003e\n\n\u003ch3\u003eCustom PHP or Laravel website\u003c/h3\u003e\n\n\u003cp\u003eA custom application can integrate with a payment provider through its documented API, checkout flow and webhook system, provided the merchant is eligible and has access to the relevant service.\u003c/p\u003e\n\n\u003cp\u003eThis approach is useful when your store needs custom order rules, multiple payment methods, inventory synchronization, invoice generation or integration with an existing business management system.\u003c/p\u003e\n\n\u003cp\u003eFor an existing website, begin by mapping its order process. Identify where orders are created, when stock is reserved, how payment status is stored and what should happen after a successful or failed payment. That will determine how the integration should work.\u003c/p\u003e\n\n\u003ch2\u003e6. What a Secure Payment Integration Should Do\u003c/h2\u003e\n\n\u003cp\u003eA payment integration is not complete simply because a customer can reach a payment page. Your website must also verify the result and keep its order records accurate.\u003c/p\u003e\n\n\u003cp\u003eConsider a customer purchasing a product from a Laravel-powered online store.\u003c/p\u003e\n\n\u003col\u003e\n  \u003cli\u003e\u003cstrong\u003eCreate the order:\u003c/strong\u003e The website validates the cart and creates the order with a pending-payment status.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eCreate a payment record:\u003c/strong\u003e The system saves the order reference, amount, currency, payment provider and transaction attempt.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eInitiate payment:\u003c/strong\u003e The backend communicates with the provider using its documented and authenticated integration method.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eSend the customer to checkout:\u003c/strong\u003e The customer completes the payment through the supported provider experience, QR payment or other approved method.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eReceive the result:\u003c/strong\u003e The provider returns a server notification or webhook where the service supports it.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eVerify the transaction:\u003c/strong\u003e The application validates the notification using the provider's required signature, hash, authentication or transaction-status procedure.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eUpdate the order:\u003c/strong\u003e Only after successful verification does the system mark the payment as paid and continue the order workflow.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eReconcile records:\u003c/strong\u003e The business can compare its transactions with provider reports and settlement records.\u003c/li\u003e\n\u003c/ol\u003e\n\n\u003cp\u003eThe exact API and verification procedure differ between providers. Developers must follow the current integration documentation rather than assuming every gateway uses the same callback format.\u003c/p\u003e\n\n\u003ch3\u003eNever trust the browser redirect alone\u003c/h3\u003e\n\n\u003cp\u003eA common implementation mistake is marking an order as paid simply because the customer returns to a success URL.\u003c/p\u003e\n\n\u003cp\u003eA browser redirect is not sufficient proof of payment. The customer may close the browser, network connectivity may fail, a request may be modified or the return page may load before the payment result is fully confirmed.\u003c/p\u003e\n\n\u003cp\u003eUse the provider's documented server-side verification mechanism and confirm that the transaction matches the expected order, amount and currency before updating the order status.\u003c/p\u003e\n\n\u003ch3\u003ePrevent duplicate payments and duplicate updates\u003c/h3\u003e\n\n\u003cp\u003ePayment providers may retry notifications when your website does not respond successfully. Customers may also refresh pages or repeat a payment attempt.\u003c/p\u003e\n\n\u003cp\u003eYour application should handle repeated notifications safely. A verified transaction should not create duplicate orders, deduct stock twice or send repeated fulfilment instructions.\u003c/p\u003e\n\n\u003ch3\u003eKeep payment credentials secure\u003c/h3\u003e\n\n\u003cp\u003eAPI secrets and private credentials belong on the server, not in publicly accessible JavaScript or browser source code. Do not store sensitive card details unnecessarily. Prefer the provider's hosted checkout or approved tokenization approach when available.\u003c/p\u003e\n\n\u003ch2\u003e7. An Example: Connecting a Payment to a Laravel Order\u003c/h2\u003e\n\n\u003cp\u003eSuppose an online store sells clothing and accessories. A customer selects two products, enters a delivery address and chooses a digital payment method.\u003c/p\u003e\n\n\u003cp\u003eA sensible application workflow could look like this:\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003eStage\u003c/th\u003e\n      \u003cth\u003eOrder status\u003c/th\u003e\n      \u003cth\u003eApplication action\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eCheckout submitted\u003c/td\u003e\n      \u003ctd\u003ePending Payment\u003c/td\u003e\n      \u003ctd\u003eValidate products, quantities, prices and available stock.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003ePayment initiated\u003c/td\u003e\n      \u003ctd\u003ePayment Processing\u003c/td\u003e\n      \u003ctd\u003eSave the payment attempt and communicate with the provider.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eCustomer completes payment\u003c/td\u003e\n      \u003ctd\u003eAwaiting Verification\u003c/td\u003e\n      \u003ctd\u003eWait for the provider's verified response.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003ePayment confirmed\u003c/td\u003e\n      \u003ctd\u003ePaid / Confirmed\u003c/td\u003e\n      \u003ctd\u003eUpdate payment records and continue fulfilment.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003ePayment fails\u003c/td\u003e\n      \u003ctd\u003ePayment Failed\u003c/td\u003e\n      \u003ctd\u003eKeep an accurate failure record and offer a safe retry where appropriate.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eCustomer closes checkout\u003c/td\u003e\n      \u003ctd\u003ePending / Expired\u003c/td\u003e\n      \u003ctd\u003eApply the configured expiry and stock-release rules.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eA Laravel implementation might use separate records for orders and payment attempts, queued notifications for non-critical work, and a dedicated webhook endpoint for provider notifications.\u003c/p\u003e\n\n\u003cp\u003eFor example, an order can have more than one payment attempt if the first attempt fails and the customer tries another method. Keeping the order and payment records separate makes this process easier to audit.\u003c/p\u003e\n\n\u003cp\u003eFor businesses with several payment providers, a consistent internal payment interface can also help avoid writing unrelated order logic for every gateway.\u003c/p\u003e\n\n\u003ch2\u003e8. Seven Payment Integration Mistakes That Cause Problems\u003c/h2\u003e\n\n\u003ch3\u003e1. Showing a QR code without a reliable payment-matching process\u003c/h3\u003e\n\n\u003cp\u003eA reusable QR code may be enough for a physical counter or a simple manual workflow. But an online store needs to identify which customer and order a payment belongs to. Use a provider-supported payment request or verification flow when available.\u003c/p\u003e\n\n\u003ch3\u003e2. Treating an uploaded payment screenshot as confirmation\u003c/h3\u003e\n\n\u003cp\u003eScreenshots can be edited, reused or submitted for the wrong transaction. Verify payment through the bank or provider's authoritative records before confirming an order.\u003c/p\u003e\n\n\u003ch3\u003e3. Marking an order as paid from a success-page URL\u003c/h3\u003e\n\n\u003cp\u003eA redirect is not a substitute for transaction verification. Confirm the payment on the server through the provider's documented method.\u003c/p\u003e\n\n\u003ch3\u003e4. Ignoring failed, cancelled and pending payments\u003c/h3\u003e\n\n\u003cp\u003eYour system should record unsuccessful attempts and explain what the customer can do next. Do not leave orders in a confusing state indefinitely.\u003c/p\u003e\n\n\u003ch3\u003e5. Testing only successful transactions\u003c/h3\u003e\n\n\u003cp\u003eTest failed payments, cancelled checkouts, timeouts, repeated notifications, duplicate requests, refunds and cases where the customer pays but the browser does not return to your website.\u003c/p\u003e\n\n\u003ch3\u003e6. Forgetting reconciliation\u003c/h3\u003e\n\n\u003cp\u003eThe amount recorded in your website should be compared with provider transaction reports and settlement records. A successful application notification and an actual settlement are related but distinct operational events.\u003c/p\u003e\n\n\u003ch3\u003e7. Making checkout difficult on mobile\u003c/h3\u003e\n\n\u003cp\u003eCustomers should be able to understand the total amount, choose a payment method and complete the transaction without unnecessary steps. Keep error messages understandable and provide a clear route back to the order when payment fails.\u003c/p\u003e\n\n\u003ch2\u003e9. What Should You Prepare Before Applying for a Payment Provider?\u003c/h2\u003e\n\n\u003cp\u003eMerchant onboarding processes differ, but a business can prepare some information in advance to avoid unnecessary delays.\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eBusiness and owner identity details.\u003c/li\u003e\n  \u003cli\u003eBusiness or registration documents where applicable.\u003c/li\u003e\n  \u003cli\u003eA bank account and settlement information accepted by the provider.\u003c/li\u003e\n  \u003cli\u003eA working website or a clear description of the planned business.\u003c/li\u003e\n  \u003cli\u003eProduct or service descriptions and pricing.\u003c/li\u003e\n  \u003cli\u003eBusiness contact information and customer support details.\u003c/li\u003e\n  \u003cli\u003eDelivery, return, refund and cancellation policies relevant to the business.\u003c/li\u003e\n  \u003cli\u003ePrivacy policy and terms of service.\u003c/li\u003e\n  \u003cli\u003eAn estimate of expected transaction volume and average order value, if requested.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eThese are preparation suggestions, not a universal regulatory checklist. Your bank or payment provider decides which documents and due-diligence steps apply to your business.\u003c/p\u003e\n\n\u003cp\u003eFor Raast, SBP explains that merchants can enable payment acceptance through their respective banks or payment service providers. It separately directs banks, EMIs and payment providers seeking technical integration with Raast to contact SBP for the relevant onboarding process.\u003c/p\u003e\n\n\u003cp\u003eIn other words, a merchant normally approaches its bank or payment provider for access. A website developer builds the supported merchant integration; the developer does not become a Raast participant simply by writing an API connection.\u003c/p\u003e\n\n\u003cp\u003eRead \u003ca href=\"https://www.sbp.org.pk/our-subsidiaries/raast/join-raast\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eSBP's guidance for businesses and merchants joining Raast\u003c/a\u003e.\u003c/p\u003e\n\n\u003ch2\u003e10. How to Know Whether Your Business Needs a Custom Payment Integration\u003c/h2\u003e\n\n\u003cp\u003eNot every business needs a fully custom payment system. A hosted checkout, payment link or maintained e-commerce plugin may be enough for a straightforward store.\u003c/p\u003e\n\n\u003cp\u003eCustom development becomes worth considering when the payment process must connect with other business operations.\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003eBusiness requirement\u003c/th\u003e\n      \u003cth\u003ePossible solution\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eYou need to accept payments on a basic website.\u003c/td\u003e\n      \u003ctd\u003eEvaluate a provider-hosted checkout or payment link.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eYou operate a WooCommerce store.\u003c/td\u003e\n      \u003ctd\u003eCheck for a suitable, maintained provider plugin.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eYou use a custom PHP or Laravel store.\u003c/td\u003e\n      \u003ctd\u003eIntegrate the provider's supported API and transaction verification flow.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eYou need payment status connected to inventory and fulfilment.\u003c/td\u003e\n      \u003ctd\u003eConnect checkout events with order and inventory workflows.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eYou receive payments through several channels.\u003c/td\u003e\n      \u003ctd\u003eConsider a centralized payment and reconciliation dashboard.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eYou manage quotations, invoices or B2B orders.\u003c/td\u003e\n      \u003ctd\u003eConsider payment links or a custom invoice-payment workflow where supported.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eThe best solution is the simplest one that reliably meets your actual requirements. Custom software should solve a real limitation, not add unnecessary complexity.\u003c/p\u003e\n\n\u003ch2\u003e11. How Lishaq Solutions Can Help\u003c/h2\u003e\n\n\u003cp\u003eAdding a payment option to a website is only one part of the job. The integration should fit the way your business creates orders, manages customers, handles inventory and records transactions.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eLishaq Solutions\u003c/strong\u003e develops custom e-commerce websites and Laravel/PHP business applications. Depending on your provider, merchant eligibility and technical requirements, we can help plan and build:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003ePayment gateway integration for supported local and international providers.\u003c/li\u003e\n  \u003cli\u003eRaast or wallet payment workflows through a provider's supported merchant integration.\u003c/li\u003e\n  \u003cli\u003eCustom checkout systems for Laravel and PHP applications.\u003c/li\u003e\n  \u003cli\u003eOrder and payment status synchronization.\u003c/li\u003e\n  \u003cli\u003ePayment transaction history and reconciliation dashboards.\u003c/li\u003e\n  \u003cli\u003eInventory and fulfilment updates linked to verified payments.\u003c/li\u003e\n  \u003cli\u003ePayment failure handling and customer-friendly retry workflows.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eExplore our \u003ca href=\"/services/ecommerce-development/\"\u003ecustom e-commerce development service\u003c/a\u003e and \u003ca href=\"/services/laravel-development/\"\u003eLaravel development service\u003c/a\u003e.\u003c/p\u003e\n\n\u003cp\u003eWe are a software development provider, not a bank, payment gateway or SBP-regulated payment institution. Merchant approval, payment processing, settlement, provider fees and access to payment rails are handled by the relevant bank or regulated provider. We build the website-side integration when the provider supports the required access.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003ePlanning to accept online payments on your website?\u003c/strong\u003e \u003ca href=\"/contact/\"\u003eContact Lishaq Solutions\u003c/a\u003e and tell us which platform you use, which payment methods you want to offer and whether you need a new checkout or an integration with an existing system. We can help assess the technical work and identify the information you'll need from your payment provider.\u003c/p\u003e\n\n\u003ch2\u003eFrequently Asked Questions\u003c/h2\u003e\n\n\u003ch3\u003eHow can I accept online payments in Pakistan?\u003c/h3\u003e\n\n\u003cp\u003eYou can explore payment gateways, mobile wallet integrations, Raast P2M through a participating bank or payment provider, and payment links. The available options depend on your business eligibility, location, provider support and website platform.\u003c/p\u003e\n\n\u003ch3\u003eCan I accept Raast payments on my website?\u003c/h3\u003e\n\n\u003cp\u003eRaast P2M supports merchant payment modes such as QR codes, merchant aliases, IBAN and Request to Pay. To use these on a website, ask your bank or payment provider which online merchant integration and payment-confirmation features it supports. A QR image alone does not automatically provide order-level verification.\u003c/p\u003e\n\n\u003ch3\u003eCan a Laravel website integrate with a payment gateway?\u003c/h3\u003e\n\n\u003cp\u003eYes. A Laravel application can integrate with a provider's documented API, hosted checkout or other supported payment flow. The implementation should verify transaction results on the server and update the order only after successful verification.\u003c/p\u003e\n\n\u003ch3\u003eIs Raast the same as a card payment gateway?\u003c/h3\u003e\n\n\u003cp\u003eNo. Raast P2M is an account-based merchant payment service within Pakistan's instant payment system. A card gateway processes supported debit or credit card payments. They are different payment methods and may be offered through different providers or integration arrangements.\u003c/p\u003e\n\n\u003ch3\u003eAre Raast payments free for businesses?\u003c/h3\u003e\n\n\u003cp\u003eDo not assume that every merchant service is free. Merchant fees and service charges depend on current provider terms. The SBP subsidy circular for Raast P2M QR transactions specified a period ending on 30 June 2026, so businesses should request current written pricing from their bank or payment provider.\u003c/p\u003e\n\n\u003ch3\u003eCan I accept both Cash on Delivery and online payments?\u003c/h3\u003e\n\n\u003cp\u003eYes. An online store can offer several payment methods if its platform, provider and business setup support them. Make sure that each payment method creates a clear order status and that COD orders follow a separate fulfilment and reconciliation process.\u003c/p\u003e\n\n\u003ch3\u003eDo I need a payment gateway to accept bank transfers?\u003c/h3\u003e\n\n\u003cp\u003eNot necessarily. A business may accept manual transfers using its bank details, but verifying each payment and matching it to an order can require staff work. A provider-supported payment request or integration may make confirmation and reconciliation more structured.\u003c/p\u003e\n\n\u003ch3\u003eHow much does payment gateway integration cost in Pakistan?\u003c/h3\u003e\n\n\u003cp\u003eThere is no universal price. Costs depend on the payment provider, merchant fees, integration method, number of payment methods, website platform and custom business requirements. Request the current provider fee schedule and a separate development estimate before proceeding.\u003c/p\u003e\n\n\u003ch3\u003eCan an existing website be upgraded to accept online payments?\u003c/h3\u003e\n\n\u003cp\u003eOften, yes. The work depends on how the current website is built and whether a compatible plugin, hosted checkout or API is available. The existing order process should be reviewed before adding payment functionality.\u003c/p\u003e\n\n\u003ch3\u003eWhat happens if a customer pays but the website still shows payment pending?\u003c/h3\u003e\n\n\u003cp\u003eThis can happen when a browser closes, a network request fails or a provider notification is delayed. A well-designed integration should support server-side payment verification, safe retries and a way to reconcile the transaction with the provider's records before changing the order status.\u003c/p\u003e\n\n\u003ch2\u003eOfficial Sources and Further Reading\u003c/h2\u003e\n\n\u003cul\u003e\n  \u003cli\u003e\u003ca href=\"https://www.sbp.org.pk/psd/pdf/PS-Review-Q3FY26.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eState Bank of Pakistan — Payment Systems Quarterly Review, Q3 FY26 (January–March 2026)\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://www.sbp.org.pk/our-subsidiaries/raast/raast-person-to-merchant\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eState Bank of Pakistan — Raast Person-to-Merchant (P2M)\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://www.sbp.org.pk/our-subsidiaries/raast/join-raast\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eState Bank of Pakistan — Joining Raast as a Business or Merchant\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://www.sbp.org.pk/circulars/pspod-circular-no-04-of-2023\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eState Bank of Pakistan — Launch of Raast Person-to-Merchant Service\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://www.sbp.org.pk/circulars/pspod-circular-no-03-of-2025\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eState Bank of Pakistan — Raast P2M QR Subsidy Circular (September 2025)\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e","category":"E-commerce","author":"Muhammad Ishaq","date":"2026-11-28T19:00:00.000Z","updated_at":"2026-11-28T19:00:00.000Z","image":"https://lishaqsolutions.com/images/blogs/online-payment-integration-pakistan.webp","meta_description":"Learn how to accept online payments in Pakistan using Raast, digital wallets and card gateways. Compare options and plan secure e-commerce checkout integration."};
+</script>
+
+
+
+    <!-- Common schemas -->
+    <script id="organization" type="application/ld+json"></script>
+
+    <script id="website" type="application/ld+json"></script>
+
+
+    <!-- Page Schema -->
+    <script id="page-schema" type="application/ld+json"></script>
+
+    <script src="/js/schema.js"></script>
+
+</body>
+
+</html>
