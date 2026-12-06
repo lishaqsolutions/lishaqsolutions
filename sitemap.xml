@@ -1,93 +1,140 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset
-    xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
->
 
-        <url>
-            <loc>https://lishaqsolutions.com/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/about/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/contact/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/pharmadesk/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/products/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/projects/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/services/</loc>
-            
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/google-search-console-ai-report-2026/</loc>
-            
-            <lastmod>2026-12-05</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/prepare-ecommerce-store-ai-shopping-agents/</loc>
-            
-            <lastmod>2026-12-01</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/online-payment-integration-pakistan/</loc>
-            
-            <lastmod>2026-11-28</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/reduce-cod-returns-pakistan/</loc>
-            
-            <lastmod>2026-11-07</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/whatsapp-business-api-pakistan-2026/</loc>
-            
-            <lastmod>2026-11-01</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/ai-business-agents-muse-2026/</loc>
-            
-            <lastmod>2026-10-31</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/php2shell-critical-rce-vulnerability-2026/</loc>
-            
-            <lastmod>2026-10-27</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/why-business-website-not-getting-customers-2026/</loc>
-            
-            <lastmod>2026-10-14</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/ai-automation-small-business-2026/</loc>
-            
-            <lastmod>2026-10-09</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/pos-software-small-business/</loc>
-            
-            <lastmod>2026-10-09</lastmod>
-        </url>
-        <url>
-            <loc>https://lishaqsolutions.com/blog/fix-laravel-error-500/</loc>
-            
-            <lastmod>2026-06-05</lastmod>
-        </url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Main Pages -->
+    <url>
+        <loc>https://lishaqsolutions.com/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/about/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/contact/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/products/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/</loc>
+    </url>
+
+    <!-- Products -->
+    <url>
+        <loc>https://lishaqsolutions.com/products/pharmadesk/</loc>
+    </url>
+
+    <!-- Service Pages -->
+    <url>
+        <loc>https://lishaqsolutions.com/services/pos-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/inventory-management-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/admin-dashboards/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/ecommerce-development/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/landing-page-design/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/bug-fixing/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/website-optimization/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/laravel-development/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/services/coding-mentorship/</loc>
+    </url>
+
+    <!-- Project Case Studies -->
+    <url>
+        <loc>https://lishaqsolutions.com/projects/restaurant-pos-pro/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/rent-management-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/uada-website-admin-panel/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/print-management-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/barioo-erp-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/mobile-fix-service-management-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/taxita-api-system/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/dress-hub-ecommerce/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/apple-hub-store/</loc>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/projects/al-rawan-uniform-store/</loc>
+    </url>
+
+    <!-- Blog Articles -->
+    <url>
+        <loc>https://lishaqsolutions.com/blog/google-search-console-ai-report-2026/</loc>
+        <lastmod>2026-12-05</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/prepare-ecommerce-store-ai-shopping-agents/</loc>
+        <lastmod>2026-12-01</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/online-payment-integration-pakistan/</loc>
+        <lastmod>2026-11-28</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/reduce-cod-returns-pakistan/</loc>
+        <lastmod>2026-11-07</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/whatsapp-business-api-pakistan-2026/</loc>
+        <lastmod>2026-11-01</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/ai-business-agents-muse-2026/</loc>
+        <lastmod>2026-10-31</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/php2shell-critical-rce-vulnerability-2026/</loc>
+        <lastmod>2026-10-27</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/why-business-website-not-getting-customers-2026/</loc>
+        <lastmod>2026-10-14</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/ai-automation-small-business-2026/</loc>
+        <lastmod>2026-10-09</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/pos-software-small-business/</loc>
+        <lastmod>2026-10-09</lastmod>
+    </url>
+    <url>
+        <loc>https://lishaqsolutions.com/blog/fix-laravel-error-500/</loc>
+        <lastmod>2026-06-05</lastmod>
+    </url>
+
 </urlset>
