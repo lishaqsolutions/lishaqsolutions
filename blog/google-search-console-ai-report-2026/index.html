@@ -1,0 +1,2075 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026 | Lishaq Solutions</title>
+
+    <meta name="description" content="Google now reports AI Overviews and AI Mode clicks and CTR. Learn to track AI search traffic, measure leads and improve pages that convert.">
+
+    <meta name="robots" content="index,follow">
+
+    <link rel="canonical" href="https://lishaqsolutions.com/blog/google-search-console-ai-report-2026/">
+
+    <meta property="og:type" content="article">
+
+    <meta property="og:title" content="Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026">
+
+    <meta property="og:description" content="Google now reports AI Overviews and AI Mode clicks and CTR. Learn to track AI search traffic, measure leads and improve pages that convert.">
+
+    <meta property="og:url" content="https://lishaqsolutions.com/blog/google-search-console-ai-report-2026/">
+
+    <meta property="og:image" content="https://lishaqsolutions.com/images/blogs/google-search-console-ai-report-2026.webp">
+
+    <meta property="og:site_name" content="Lishaq Solutions">
+
+    <meta property="og:locale" content="en_US">
+
+    <meta property="og:image:alt" content="Lishaq Solutions">
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026">
+
+    <meta name="twitter:description" content="Google now reports AI Overviews and AI Mode clicks and CTR. Learn to track AI search traffic, measure leads and improve pages that convert.">
+
+    <meta name="twitter:image" content="https://lishaqsolutions.com/images/blogs/google-search-console-ai-report-2026.webp">
+
+    <link rel="icon" href="/images/logo.png" type="image/png">
+
+    <link rel="stylesheet" href="/css/styles.min.css">
+    <style>
+        /* =========================================================
+   Lishaq Solutions
+   Blog Experience
+   ========================================================= */
+
+.blog-hero {
+    position: relative;
+    padding: 96px 0 62px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.blog-hero::before {
+    content: "";
+    position: absolute;
+    width: 700px;
+    height: 400px;
+    top: -250px;
+    left: 50%;
+    transform: translateX(-50%);
+    background:
+        radial-gradient(
+            circle,
+            rgba(47, 123, 255, .20),
+            transparent 68%
+        );
+    pointer-events: none;
+}
+
+.blog-hero-content {
+    position: relative;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.blog-hero .eyebrow {
+    margin-bottom: 14px;
+}
+
+.blog-hero h1 {
+    margin: 0;
+    font-size: clamp(2.7rem, 6vw, 4.8rem);
+    line-height: 1;
+    letter-spacing: -.05em;
+}
+
+.blog-hero p {
+    max-width: 690px;
+    margin: 22px auto 0;
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   Blog controls
+   ========================================================= */
+
+.blog-library {
+    padding-top: 20px;
+}
+
+.blog-toolbar {
+    display: grid;
+    grid-template-columns: minmax(280px, 1fr) auto;
+    grid-template-areas:
+        "search status"
+        "filters filters";
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 28px;
+    padding: 12px;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 16px;
+    background: rgba(15,23,51,.55);
+    backdrop-filter: blur(16px);
+}
+
+.blog-search {
+    grid-area: search;
+    position: relative;
+}
+
+.blog-search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--primary);
+    pointer-events: none;
+}
+
+.blog-search input {
+    width: 100%;
+    height: 48px;
+    padding: 0 16px 0 44px;
+    border: 1px solid rgba(120,180,255,.14);
+    border-radius: 10px;
+    outline: none;
+    background: rgba(8,13,32,.70);
+    color: var(--text);
+    font: inherit;
+}
+
+.blog-search input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(79,195,255,.07);
+}
+
+.blog-search input::placeholder {
+    color: var(--muted);
+}
+
+.blog-status {
+    grid-area: status;
+    margin: 0;
+    color: var(--muted);
+    font-size: .76rem;
+}
+
+.blog-filters {
+    grid-area: filters;
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.blog-filters::-webkit-scrollbar {
+    display: none;
+}
+
+.blog-filter {
+    flex: 0 0 auto;
+    padding: 8px 13px;
+    border: 1px solid rgba(120,180,255,.12);
+    border-radius: 999px;
+    background: rgba(255,255,255,.025);
+    color: var(--muted);
+    font: inherit;
+    font-size: .76rem;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.blog-filter:hover {
+    color: var(--text);
+    border-color: rgba(110,224,255,.25);
+}
+
+.blog-filter.active {
+    color: #06122a;
+    background: var(--gradient-primary);
+    border-color: transparent;
+}
+
+
+/* =========================================================
+   Featured
+   ========================================================= */
+
+.blog-featured-wrap {
+    margin-bottom: 30px;
+}
+
+.blog-featured {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr);
+    min-height: 450px;
+    overflow: hidden;
+    border: 1px solid rgba(120,180,255,.12);
+    border-radius: 22px;
+    background: #101936;
+    box-shadow: 0 25px 65px rgba(0,0,0,.28);
+    transition: .3s ease;
+}
+
+.blog-featured:hover {
+    transform: translateY(-4px);
+    border-color: rgba(110,224,255,.26);
+}
+
+.blog-featured-image {
+    position: relative;
+    min-height: 450px;
+    overflow: hidden;
+}
+
+.blog-featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .7s ease;
+}
+
+.blog-featured:hover .blog-featured-image img {
+    transform: scale(1.04);
+}
+
+.blog-featured-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(
+            180deg,
+            transparent 45%,
+            rgba(5,9,23,.35)
+        );
+}
+
+.blog-featured-badge {
+    position: absolute;
+    z-index: 2;
+    top: 18px;
+    left: 18px;
+    padding: 6px 10px;
+    border: 1px solid rgba(110,224,255,.20);
+    border-radius: 999px;
+    background: rgba(7,12,30,.72);
+    color: var(--primary);
+    font-size: .66rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    backdrop-filter: blur(10px);
+}
+
+.blog-featured-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 48px;
+}
+
+.blog-featured-kicker {
+    margin-bottom: 16px;
+    color: var(--primary);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.blog-featured-body h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(1.7rem, 3vw, 2.75rem);
+    line-height: 1.08;
+    letter-spacing: -.035em;
+}
+
+.blog-featured-body p {
+    margin: 18px 0 0;
+    color: var(--muted);
+    font-size: .92rem;
+    line-height: 1.8;
+}
+
+.blog-featured-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: .74rem;
+}
+
+.blog-featured-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    margin-top: 27px;
+    color: var(--primary);
+    font-size: .82rem;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   Cards
+   ========================================================= */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 20px;
+}
+
+.blog-card-v2 {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-width: 0;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 16px;
+    background: #101936;
+    box-shadow: 0 16px 38px rgba(0,0,0,.18);
+    transition: .3s ease;
+}
+
+.blog-card-v2:hover {
+    transform: translateY(-5px);
+    border-color: rgba(110,224,255,.24);
+    box-shadow: 0 22px 55px rgba(0,0,0,.28);
+}
+
+.blog-card-image {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.blog-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .55s ease;
+}
+
+.blog-card-v2:hover .blog-card-image img {
+    transform: scale(1.05);
+}
+
+.blog-card-category {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    z-index: 2;
+    padding: 5px 9px;
+    border-radius: 7px;
+    background: rgba(7,12,30,.78);
+    border: 1px solid rgba(110,224,255,.16);
+    color: var(--primary);
+    font-size: .65rem;
+    font-weight: 700;
+    backdrop-filter: blur(8px);
+}
+
+.blog-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 235px;
+    padding: 19px;
+}
+
+.blog-card-meta {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: .69rem;
+}
+
+.blog-card-content h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.12rem;
+    line-height: 1.35;
+}
+
+.blog-card-content p {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .83rem;
+    line-height: 1.7;
+}
+
+.blog-card-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 17px;
+    border-top: 1px solid rgba(120,180,255,.07);
+}
+
+.blog-card-author {
+    overflow: hidden;
+    color: var(--muted);
+    font-size: .68rem;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.blog-card-link {
+    flex: 0 0 auto;
+    color: var(--primary);
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.blog-hidden {
+    display: none !important;
+}
+
+
+/* =========================================================
+   Blog CTA
+   ========================================================= */
+
+.blog-business-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 38px;
+    border: 1px solid rgba(110,224,255,.11);
+    border-radius: 20px;
+    background:
+        linear-gradient(
+            125deg,
+            rgba(19,28,61,.94),
+            rgba(12,20,45,.92)
+        );
+}
+
+.blog-business-cta h2 {
+    margin: 0;
+    max-width: 720px;
+    color: var(--text);
+    font-size: clamp(1.45rem, 3vw, 2.1rem);
+    line-height: 1.15;
+}
+
+.blog-business-cta p {
+    max-width: 660px;
+    margin-top: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   ARTICLE
+   ========================================================= */
+
+#blogPost {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+}
+
+.article-page {
+    padding: 55px 20px 95px;
+}
+
+.article-top {
+    width: min(980px, 100%);
+    margin: 0 auto;
+}
+
+.article-back {
+    display: inline-flex;
+    gap: 7px;
+    margin-bottom: 22px;
+    color: var(--muted);
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.article-back:hover {
+    color: var(--primary);
+}
+
+.article-category {
+    display: inline-flex;
+    padding: 6px 10px;
+    border: 1px solid rgba(110,224,255,.15);
+    border-radius: 7px;
+    background: rgba(110,224,255,.05);
+    color: var(--primary);
+    font-size: .67rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .11em;
+}
+
+.article-page h1 {
+    max-width: 960px;
+    margin: 15px 0 0;
+    color: var(--text);
+    font-size: clamp(2.2rem, 5vw, 4.3rem);
+    line-height: 1.02;
+    letter-spacing: -.045em;
+}
+
+.article-deck {
+    max-width: 820px;
+    margin-top: 20px;
+    color: var(--muted);
+    font-size: 1.06rem;
+    line-height: 1.8;
+}
+
+.article-meta-v2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: .76rem;
+}
+
+.article-cover-v2 {
+    width: min(1120px, 100%);
+    margin: 34px auto 0;
+    aspect-ratio: 16 / 8.3;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgba(120,180,255,.12);
+    background: var(--surface);
+    box-shadow: 0 25px 65px rgba(0,0,0,.28);
+}
+
+.article-cover-v2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   Reading Layout
+   ========================================================= */
+
+.article-shell {
+    width: min(1120px, 100%);
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: minmax(0, 760px) 250px;
+    gap: 55px;
+    align-items: start;
+}
+
+.article-main {
+    min-width: 0;
+}
+
+.article-sidebar {
+    min-width: 0;
+}
+
+.article-sidebar-inner {
+    position: sticky;
+    top: 95px;
+}
+
+
+/* =========================================================
+   Share
+   ========================================================= */
+
+.article-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 30px;
+    padding-bottom: 17px;
+    border-bottom: 1px solid rgba(120,180,255,.09);
+}
+
+.article-actions-label {
+    color: var(--muted);
+    font-size: .72rem;
+    margin-right: 3px;
+}
+
+.article-action {
+    padding: 7px 11px;
+    border: 1px solid rgba(120,180,255,.11);
+    border-radius: 8px;
+    background: rgba(255,255,255,.025);
+    color: var(--muted);
+    font: inherit;
+    font-size: .70rem;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.article-action:hover {
+    color: var(--primary);
+    border-color: rgba(110,224,255,.24);
+    background: rgba(110,224,255,.045);
+}
+
+
+/* =========================================================
+   Article Typography
+   ========================================================= */
+
+.article-body {
+    max-width: 760px;
+    color: rgba(234,240,255,.88);
+    font-size: 1.03rem;
+    line-height: 1.92;
+}
+
+.article-body p {
+    margin: 0 0 23px;
+    color: rgba(234,240,255,.85);
+}
+
+.article-body h2 {
+    margin: 52px 0 16px;
+    color: var(--text);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -.03em;
+    scroll-margin-top: 105px;
+}
+
+.article-body h2::before {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 2px;
+    margin-bottom: 11px;
+    border-radius: 999px;
+    background: var(--gradient-primary);
+}
+
+.article-body h3 {
+    margin: 36px 0 12px;
+    color: var(--text);
+    font-size: 1.25rem;
+    line-height: 1.3;
+    scroll-margin-top: 105px;
+}
+
+.article-body h4 {
+    margin: 28px 0 10px;
+    color: var(--primary);
+    font-size: 1rem;
+}
+
+.article-body a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-decoration-color: rgba(110,224,255,.30);
+    text-underline-offset: 3px;
+}
+
+.article-body ul,
+.article-body ol {
+    margin: 0 0 25px;
+    padding-left: 1.35rem;
+}
+
+.article-body li {
+    margin-bottom: 8px;
+}
+
+.article-body li::marker {
+    color: var(--primary);
+}
+
+
+/* =========================================================
+   Code
+   ========================================================= */
+
+.article-body pre {
+    margin: 28px 0;
+    padding: 20px;
+    overflow-x: auto;
+    border: 1px solid rgba(120,180,255,.11);
+    border-radius: 13px;
+    background: #080d22;
+    box-shadow: 0 14px 35px rgba(0,0,0,.18);
+}
+
+.article-body pre code {
+    padding: 0;
+    background: transparent;
+    color: #dce8ff;
+    font-family:
+        "JetBrains Mono",
+        Consolas,
+        monospace;
+    font-size: .82rem;
+    line-height: 1.8;
+}
+
+.article-body :not(pre) > code {
+    padding: 3px 7px;
+    border-radius: 6px;
+    background: rgba(110,224,255,.055);
+    color: var(--neon);
+    font-family:
+        "JetBrains Mono",
+        monospace;
+    font-size: .85em;
+}
+
+
+/* =========================================================
+   Quotes / images / tables
+   ========================================================= */
+
+.article-body blockquote {
+    margin: 30px 0;
+    padding: 20px 22px;
+    border-left: 3px solid var(--primary);
+    border-radius: 0 12px 12px 0;
+    background: rgba(110,224,255,.045);
+    color: var(--muted);
+}
+
+.article-body img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    margin: 28px auto;
+    border: 1px solid rgba(120,180,255,.11);
+    border-radius: 12px;
+    box-shadow: 0 16px 38px rgba(0,0,0,.20);
+}
+
+.article-body table {
+    width: 100%;
+    margin: 30px 0;
+    border-collapse: collapse;
+    overflow: hidden;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 12px;
+    font-size: .86rem;
+}
+
+.article-body th,
+.article-body td {
+    padding: 11px 13px;
+    border-bottom: 1px solid rgba(120,180,255,.08);
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-body th {
+    color: var(--text);
+    background: rgba(110,224,255,.045);
+}
+
+.article-body td {
+    color: var(--muted);
+}
+
+
+/* =========================================================
+   TOC
+   ========================================================= */
+
+.article-toc {
+    padding: 17px;
+    border: 1px solid rgba(120,180,255,.10);
+    border-radius: 14px;
+    background: rgba(15,23,51,.58);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+    backdrop-filter: blur(12px);
+}
+
+.article-toc-title {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+    margin-bottom: 11px;
+    color: var(--text);
+    font-size: .70rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+}
+
+.article-toc-title::before {
+    content: "";
+    width: 15px;
+    height: 2px;
+    border-radius: 999px;
+    background: var(--gradient-primary);
+}
+
+.article-toc nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.article-toc a {
+    padding: 7px 8px;
+    border-left: 1px solid transparent;
+    border-radius: 5px;
+    color: var(--muted);
+    font-size: .72rem;
+    line-height: 1.5;
+}
+
+.article-toc a:hover {
+    color: var(--primary);
+    background: rgba(110,224,255,.04);
+    border-left-color: var(--primary);
+}
+
+.article-toc a.toc-h3 {
+    padding-left: 18px;
+    font-size: .69rem;
+}
+
+
+/* =========================================================
+   Article CTA
+   ========================================================= */
+
+.article-sidebar-card,
+.article-bottom-cta {
+    border: 1px solid rgba(110,224,255,.11);
+    background:
+        linear-gradient(
+            135deg,
+            rgba(19,28,61,.94),
+            rgba(12,20,45,.90)
+        );
+}
+
+.article-sidebar-card {
+    margin-top: 16px;
+    padding: 20px;
+    border-radius: 14px;
+}
+
+.article-sidebar-card h3 {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.03rem;
+}
+
+.article-sidebar-card p {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .77rem;
+    line-height: 1.7;
+}
+
+.article-sidebar-card .btn {
+    width: 100%;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.article-bottom-cta {
+    margin-top: 50px;
+    padding: 29px;
+    border-radius: 17px;
+}
+
+.article-bottom-cta h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: clamp(1.3rem, 2.5vw, 1.75rem);
+    line-height: 1.2;
+}
+
+.article-bottom-cta p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: .87rem;
+    line-height: 1.7;
+}
+
+.article-bottom-cta .btn {
+    margin-top: 18px;
+}
+
+
+/* =========================================================
+   Related
+   ========================================================= */
+
+.related-articles {
+    margin-top: 60px;
+    padding-top: 38px;
+    border-top: 1px solid rgba(120,180,255,.09);
+}
+
+.related-articles h2 {
+    margin: 0 0 20px;
+    color: var(--text);
+    font-size: 1.45rem;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 13px;
+}
+
+.related-card {
+    display: block;
+    padding: 16px;
+    border: 1px solid rgba(120,180,255,.09);
+    border-radius: 13px;
+    background: rgba(15,23,51,.45);
+    transition: .25s ease;
+}
+
+.related-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(110,224,255,.22);
+}
+
+.related-card-category {
+    color: var(--primary);
+    font-size: .64rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.related-card h3 {
+    margin: 8px 0 0;
+    color: var(--text);
+    font-size: .9rem;
+    line-height: 1.4;
+}
+
+.related-card-meta {
+    margin-top: 9px;
+    color: var(--muted);
+    font-size: .68rem;
+}
+
+
+/* =========================================================
+   Progress
+   ========================================================= */
+
+#readingProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    z-index: 5000;
+    background: var(--gradient-primary);
+    box-shadow: 0 0 12px rgba(79,195,255,.45);
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .blog-featured {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-featured-image {
+        aspect-ratio: 16 / 9;
+        min-height: 0;
+    }
+
+    .blog-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .article-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .article-sidebar {
+        display: none;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .blog-hero {
+        padding: 65px 0 44px;
+    }
+
+    .blog-hero h1 {
+        font-size: 2.45rem;
+    }
+
+    .blog-toolbar {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "status"
+            "search"
+            "filters";
+    }
+
+    .blog-featured-body {
+        padding: 24px;
+    }
+
+    .blog-featured-body h2 {
+        font-size: 1.6rem;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .blog-business-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px 22px;
+    }
+
+    .blog-business-cta .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .article-page {
+        padding: 35px 16px 65px;
+    }
+
+    .article-page h1 {
+        font-size: 2.15rem;
+    }
+
+    .article-shell {
+        margin-top: 35px;
+    }
+
+    .article-body {
+        font-size: .98rem;
+        line-height: 1.82;
+    }
+
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .blog-hero h1 {
+        font-size: 2.15rem;
+    }
+
+    .blog-featured-body {
+        padding: 21px;
+    }
+
+    .blog-featured-body h2 {
+        font-size: 1.45rem;
+    }
+
+    .blog-card-content {
+        padding: 18px;
+    }
+
+    .blog-business-cta {
+        padding: 22px 18px;
+    }
+
+    .article-page h1 {
+        font-size: 1.95rem;
+    }
+
+    .article-cover-v2 {
+        aspect-ratio: 16 / 10;
+        border-radius: 15px;
+    }
+
+    .article-actions {
+        gap: 6px;
+    }
+
+    .article-action {
+        padding: 6px 8px;
+        font-size: .67rem;
+    }
+
+    .article-body pre {
+        padding: 15px;
+    }
+
+    .article-body pre code {
+        font-size: .76rem;
+    }
+
+}
+    </style>
+
+
+        <meta name="author" content="Muhammad Ishaq">
+        <meta property="article:published_time"
+              content="2026-12-05T19:00:00.000Z">
+        <meta property="article:modified_time"
+              content="2026-12-05T19:00:00.000Z">
+        <meta property="article:section"
+              content="SEO &amp; Website Growth">
+        <meta property="og:image:alt"
+              content="Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026">
+        <meta name="twitter:image:alt"
+              content="Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026">
+    
+</head>
+
+<body>
+
+    <div id="readingProgress"></div>
+
+    <div id="header"></div>
+
+
+    <main>
+
+        <div id="blogPost" class="container">
+
+        <article class="article-page">
+
+            <div class="article-top">
+
+                <a
+                    href="/blog/"
+                    class="article-back"
+                >
+                    ← Back to blog
+                </a>
+
+                <div class="article-category">
+                    SEO &amp; Website Growth
+                </div>
+
+                <h1>
+                    Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026
+                </h1>
+
+                
+                            <p class="article-deck">
+                                Google has added clicks and CTR to its AI search performance reporting. Learn how to find traffic from AI Overviews and AI Mode, identify pages that attract visitors, measure real enquiries in Google Analytics, and improve your website&#039;s ability to convert...
+                            </p>
+                        
+
+                <div class="article-meta-v2">
+
+                    <span>
+                        By Muhammad Ishaq
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        December 6, 2026
+                    </span>
+
+                    <span>•</span>
+
+                    <span>
+                        22 min read
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="article-cover-v2">
+
+                <img
+                    src="/images/blogs/google-search-console-ai-report-2026.webp"
+                    alt="Google Search Console AI Report: Track AI Clicks &amp; Leads in 2026"
+                    fetchpriority="high"
+                    decoding="async"
+                >
+
+            </div>
+
+            <div class="article-shell">
+
+                <div class="article-main">
+
+                    <div class="article-actions">
+
+                        <span class="article-actions-label">
+                            Share
+                        </span>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="native"
+                        >
+                            Share
+                        </button>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="copy"
+                        >
+                            Copy link
+                        </button>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="linkedin"
+                        >
+                            LinkedIn
+                        </button>
+
+                        <button
+                            type="button"
+                            class="article-action"
+                            data-share="whatsapp"
+                        >
+                            WhatsApp
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="articleBody"
+                        class="article-body"
+                    >
+                        <p>Your website is getting impressions in Google Search. Perhaps visitors are also arriving from AI-generated search results. But there is a problem: you cannot confidently answer three important questions.</p>
+
+<ul>
+  <li>Are people actually clicking your website when it appears in Google's AI search results?</li>
+  <li>Which pages are attracting those visitors?</li>
+  <li>Are those visitors becoming enquiries, customers or sales?</li>
+</ul>
+
+<p>On <strong>1 December 2026</strong>, Google announced a major improvement to Search Console's generative AI performance reporting: website owners can now see clicks and click-through rate (CTR), in addition to impressions, from supported AI experiences in Google Search.</p>
+
+<p>Google is also introducing query groups and impression-share information in Search Console Insights, helping website owners understand the broader topics that lead to their content appearing in AI-powered search results.</p>
+
+<p>This matters because visibility, website traffic and business leads are three different things. A website can appear in AI-generated answers without receiving a click. It can receive clicks without generating enquiries. And it can receive enquiries without having a reliable way to measure which pages produced them.</p>
+
+<p>In this guide, you will learn how to use Google's new AI search reporting, identify the pages worth improving, measure genuine leads with Google Analytics 4 (GA4), and build a practical plan to turn more search visibility into business opportunities.</p>
+
+<h2 id="1-what-did-google-change-on-1-december-2026">1. What Did Google Change on 1 December 2026?</h2>
+
+<p>Google announced four Search Console improvements on 1 December 2026. They are designed to help website owners, publishers, brands and creators understand how people discover their content across Google's AI search experiences and other online properties.</p>
+
+<h3 id="update-1-ai-search-reports-now-include-clicks-and-ctr">Update 1: AI search reports now include clicks and CTR</h3>
+
+<p>Previously, the generative AI performance reports focused on impressions. Google has now added two important metrics:</p>
+
+<ul>
+  <li><strong>Clicks:</strong> How many times someone clicked a link to your website from a supported generative AI feature in Google Search.</li>
+  <li><strong>CTR:</strong> The percentage of impressions that resulted in clicks.</li>
+</ul>
+
+<p>You can view clicks, impressions and CTR in the same report, making it easier to identify pages that receive visibility and pages that actually attract visitors.</p>
+
+<h3 id="update-2-ai-search-query-groups-and-impression-share">Update 2: AI search query groups and impression share</h3>
+
+<p>Google is adding a new Generative AI features card to the Queries leading to your site section of Search Console Insights.</p>
+
+<p>Rather than showing every individual conversational search query, Google groups semantically similar queries together. These groups can be categorized as top, trending up or trending down.</p>
+
+<p>For each eligible group, the report can show:</p>
+
+<ul>
+  <li>Total impressions earned by your property across the queries in the group.</li>
+  <li>Impression share, which represents how often your property was linked in generative AI responses for that query group.</li>
+</ul>
+
+<p>Google uses grouped queries partly to protect searchers' privacy. Impression share is displayed in percentage ranges rather than as an exact percentage, and only for query groups with more than 100 impressions. The Insights card is rolling out gradually, so it may not appear in every Search Console property immediately.</p>
+
+<h3 id="update-3-ai-search-reporting-for-social-and-video-platforms">Update 3: AI search reporting for social and video platforms</h3>
+
+<p>Verified platform properties can also receive generative AI performance reporting for supported content from platforms such as YouTube, Instagram, TikTok and X.</p>
+
+<p>This is useful for businesses that publish across their website and social channels. It provides another way to understand how different content properties appear in Google's AI search experiences.</p>
+
+<h3 id="update-4-a-combined-view-of-related-website-and-social-properties">Update 4: A combined view of related website and social properties</h3>
+
+<p>Google is gradually introducing property groups for related verified website and platform properties. The goal is to provide a unified overview of search performance and generative AI visibility across those properties.</p>
+
+<p>This can help businesses that publish on several platforms understand their broader presence without examining every property in isolation.</p>
+
+<p><strong>Official announcement:</strong> <a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener noreferrer">Google Search Central — Deeper Insights into Search Generative AI and Property Group Performance in Search Console (1 December 2026)</a>.</p>
+
+<h2 id="2-what-is-the-google-search-console-ai-performance-report">2. What Is the Google Search Console AI Performance Report?</h2>
+
+<p>The Generative AI performance report is a Search Console report that shows how your website performs in supported AI-powered features within Google Search.</p>
+
+<p>Google had already rolled out the report worldwide by 31 August 2026. The December 1 update added clicks and CTR to the existing reporting.</p>
+
+<p>The Search report covers two experiences:</p>
+
+<ul>
+  <li><strong>AI Overviews:</strong> AI-generated summaries that can appear within Google Search results, with links to relevant web sources.</li>
+  <li><strong>AI Mode:</strong> Google's conversational AI search experience, where people can explore questions and follow-up topics.</li>
+</ul>
+
+<p>Google Discover has a separate generative AI performance report. The Search report does not include activity from the Gemini app, other non-Search Google products or active Search Labs experiments.</p>
+
+<p>This distinction is important. A click from an AI Overview in Google Search is not the same measurement as a visit from ChatGPT, Gemini or another AI assistant.</p>
+
+<p>You can open the report through Google's <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener noreferrer">official Generative AI performance report guide</a>.</p>
+
+<h2 id="3-understand-the-three-metrics-before-making-seo-decisions">3. Understand the Three Metrics Before Making SEO Decisions</h2>
+
+<p>One of the biggest mistakes website owners make is looking at a single number and assuming they understand their performance.</p>
+
+<p>These three metrics answer different questions.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Metric</th>
+      <th>What it means</th>
+      <th>What it tells your business</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Impressions</strong></td>
+      <td>How often links to your website were shown in supported Google AI search features.</td>
+      <td>Your website is receiving visibility in those experiences.</td>
+    </tr>
+    <tr>
+      <td><strong>Clicks</strong></td>
+      <td>How many times users clicked through to your website.</td>
+      <td>Your content attracted actual visits from those AI search results.</td>
+    </tr>
+    <tr>
+      <td><strong>CTR</strong></td>
+      <td>Clicks divided by impressions, expressed as a percentage.</td>
+      <td>The proportion of recorded impressions that produced clicks.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="a-simple-example">A simple example</h3>
+
+<p>Imagine that one of your website pages receives the following hypothetical results from Google AI search features during a reporting period:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Metric</th>
+      <th>Illustrative result</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Impressions</td>
+      <td>12,000</td>
+    </tr>
+    <tr>
+      <td>Clicks</td>
+      <td>96</td>
+    </tr>
+    <tr>
+      <td>CTR</td>
+      <td>0.8%</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>The calculation is:</p>
+
+<p><strong>CTR = (Clicks ÷ Impressions) × 100</strong></p>
+
+<p>In this example, 96 divided by 12,000 and multiplied by 100 equals 0.8%.</p>
+
+<p>This is an example for explaining the calculation, not an industry average or an expected performance benchmark.</p>
+
+<p>It tells you that the page received 96 clicks from 12,000 reported impressions. It does not tell you whether those 96 visitors read the page, contacted your business or purchased anything.</p>
+
+<p>That requires a second layer of measurement.</p>
+
+<h2 id="4-how-to-open-the-new-ai-search-report-in-google-search-console">4. How to Open the New AI Search Report in Google Search Console</h2>
+
+<p>Follow these steps to start examining your website's performance.</p>
+
+<h3 id="step-1-verify-your-website-in-search-console">Step 1: Verify your website in Search Console</h3>
+
+<p>Open <a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Google Search Console</a> and select the verified property for your website.</p>
+
+<p>If you have not verified your website yet, complete the verification process first. A verified property allows you to access the Search Console reports available for that website.</p>
+
+<h3 id="step-2-open-the-generative-ai-performance-report">Step 2: Open the Generative AI performance report</h3>
+
+<p>Use the direct report link in Google's official <a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener noreferrer">Generative AI performance report documentation</a>.</p>
+
+<p>The report displays the performance of your website in supported AI features on Google Search.</p>
+
+<h3 id="step-3-select-the-metrics-you-want-to-inspect">Step 3: Select the metrics you want to inspect</h3>
+
+<p>Choose the metrics above the chart:</p>
+
+<ul>
+  <li>Total clicks.</li>
+  <li>Total impressions.</li>
+  <li>Average CTR.</li>
+</ul>
+
+<p>Look at how they change over time. A rising impression count does not necessarily mean your website is gaining more visitors. Check whether clicks are increasing too.</p>
+
+<h3 id="step-4-examine-your-pages">Step 4: Examine your pages</h3>
+
+<p>Use the Pages dimension to identify the URLs receiving clicks and impressions from Google's generative AI search features.</p>
+
+<p>Look for pages that:</p>
+
+<ul>
+  <li>Receive impressions consistently.</li>
+  <li>Have a relatively high CTR.</li>
+  <li>Are gaining clicks over time.</li>
+  <li>Represent services, products or topics important to your business.</li>
+</ul>
+
+<h3 id="step-5-compare-countries-devices-and-dates">Step 5: Compare countries, devices and dates</h3>
+
+<p>Search Console lets you examine the report using different dimensions, including pages, countries, dates and devices.</p>
+
+<p>For example, you may discover that a particular article is attracting more mobile clicks or that a service page receives visibility in a country where you want more customers.</p>
+
+<p>The report also provides a search-type filter for text-based and multimodal web searches. Use these filters to understand which parts of your website are attracting attention.</p>
+
+<h3 id="step-6-explore-query-groups-in-search-console-insights">Step 6: Explore query groups in Search Console Insights</h3>
+
+<p>Open <a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Search Console</a> and examine the Insights report, particularly the Queries leading to your site section.</p>
+
+<p>When the new Generative AI features card is available for your property, review:</p>
+
+<ul>
+  <li>Top query groups.</li>
+  <li>Trending-up query groups.</li>
+  <li>Trending-down query groups.</li>
+  <li>Impression share for eligible groups.</li>
+</ul>
+
+<p>This can help you identify topics your audience is exploring and areas where your website may need more useful content.</p>
+
+<p><strong>Important:</strong> The new query-group card is rolling out gradually. Do not assume something is broken if you cannot see it yet. Also, a property needs sufficient AI search impressions for the performance report to display useful data.</p>
+
+<h2 id="5-what-your-ai-search-results-are-telling-you">5. What Your AI Search Results Are Telling You</h2>
+
+<p>Now comes the interesting part: using the numbers to decide what to improve.</p>
+
+<p>Here are common patterns and the practical actions they suggest.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>What you notice</th>
+      <th>Possible explanation</th>
+      <th>What to do next</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>High impressions, few clicks</td>
+      <td>Your content is being shown, but users are not clicking frequently.</td>
+      <td>Review the search intent, page title, description and the additional value offered by the page.</td>
+    </tr>
+    <tr>
+      <td>Clicks are increasing, but enquiries are not.</td>
+      <td>Visitors may not find a relevant next step or may not trust the page enough to contact you.</td>
+      <td>Improve the landing page, service relevance, contact options and lead tracking.</td>
+    </tr>
+    <tr>
+      <td>One page consistently gets AI search clicks.</td>
+      <td>The page may satisfy a recurring audience need.</td>
+      <td>Improve it carefully and publish genuinely useful related content.</td>
+    </tr>
+    <tr>
+      <td>Impression share is low for an important topic.</td>
+      <td>Your property appears in only a smaller portion of the eligible AI responses for that query group.</td>
+      <td>Identify missing questions, outdated information and opportunities to provide stronger expertise.</td>
+    </tr>
+    <tr>
+      <td>Clicks come from unexpected countries.</td>
+      <td>Your content may attract interest from people outside your intended market.</td>
+      <td>Review audience relevance, location-specific messaging and your service coverage.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Do not assume that low AI-search CTR automatically means your title is bad. An AI response may already answer a user's question, so the user may not need to visit the source. Compare CTR with the page's purpose, business value and other traffic sources before changing anything.</p>
+
+<h2 id="6-how-to-turn-ai-search-clicks-into-real-business-leads">6. How to Turn AI Search Clicks Into Real Business Leads</h2>
+
+<p>This is where many websites lose opportunities.</p>
+
+<p>They focus on ranking, impressions and traffic but forget to build a clear journey from the first visit to the next business action.</p>
+
+<p>Imagine someone finds your website through an AI-generated search response after asking Google how to improve an old business website.</p>
+
+<p>The visitor opens your article. What happens next?</p>
+
+<p>If the article provides information but does not help the reader understand what to do, the visitor may leave without exploring your services.</p>
+
+<p>A better page gives the visitor a useful next step that matches the problem they came to solve.</p>
+
+<h3 id="step-1-match-the-landing-page-to-the-visitors-question">Step 1: Match the landing page to the visitor's question</h3>
+
+<p>Someone searching for Laravel performance help should not land on a generic company homepage with no mention of Laravel.</p>
+
+<p>Someone searching for a custom inventory system should be directed towards an inventory solution, not an unrelated article about artificial intelligence.</p>
+
+<p>Create clear connections between your articles and the relevant service pages.</p>
+
+<h3 id="step-2-make-your-value-clear-immediately">Step 2: Make your value clear immediately</h3>
+
+<p>When someone opens a service page, they should quickly understand:</p>
+
+<ul>
+  <li>What problem the service solves.</li>
+  <li>Who the service is designed for.</li>
+  <li>What the development process involves.</li>
+  <li>Which features or outcomes they can expect.</li>
+  <li>How they can discuss their requirements.</li>
+</ul>
+
+<p>A visitor should not need to search through multiple pages just to discover what your business offers.</p>
+
+<h3 id="step-3-give-visitors-a-useful-next-action">Step 3: Give visitors a useful next action</h3>
+
+<p>Choose a primary call to action that matches the page's purpose.</p>
+
+<p>Examples include:</p>
+
+<ul>
+  <li>Request a website assessment.</li>
+  <li>Discuss a custom software project.</li>
+  <li>Get an estimate for a Laravel application.</li>
+  <li>Explore an inventory management solution.</li>
+  <li>Ask about a website performance issue.</li>
+</ul>
+
+<p>A clear call to action is more useful than placing several unrelated buttons on every screen.</p>
+
+<h3 id="step-4-build-confidence-before-asking-for-contact-information">Step 4: Build confidence before asking for contact information</h3>
+
+<p>People hesitate to contact a development agency when they are unsure about the quality of work, the development process or the likely cost.</p>
+
+<p>Help them make an informed decision by showing:</p>
+
+<ul>
+  <li>Relevant project examples and portfolio screenshots.</li>
+  <li>The technologies and platforms you work with.</li>
+  <li>Your development and communication process.</li>
+  <li>Common project questions and realistic limitations.</li>
+  <li>Clear contact information and response expectations.</li>
+</ul>
+
+<p>Use genuine examples and real capabilities. Do not invent customers, testimonials, certifications or performance statistics.</p>
+
+<h3 id="step-5-make-the-contact-process-easy">Step 5: Make the contact process easy</h3>
+
+<p>Your contact form should ask for the information needed to understand a project, without making the visitor complete an unnecessarily long questionnaire.</p>
+
+<p>For example, a software development enquiry could ask for a name, email address, service requirement and a short description of the problem.</p>
+
+<p>Make sure the form works on mobile, displays useful validation messages and confirms when the submission has actually been received by your system.</p>
+
+<h2 id="7-use-google-analytics-4-to-measure-real-enquiries">7. Use Google Analytics 4 to Measure Real Enquiries</h2>
+
+<p>Search Console and Google Analytics serve different purposes.</p>
+
+<p>Search Console helps you understand how people find and click your website through Google Search. Google Analytics helps you understand what visitors do after arriving.</p>
+
+<p>For a business website, one of the most important actions to measure is a successful lead submission.</p>
+
+<h3 id="what-should-you-track">What should you track?</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Visitor action</th>
+      <th>Suggested measurement</th>
+      <th>Business meaning</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Visits a service page</td>
+      <td>Page view</td>
+      <td>Shows interest in a service.</td>
+    </tr>
+    <tr>
+      <td>Clicks a WhatsApp link</td>
+      <td>WhatsApp click event</td>
+      <td>Shows an attempt to start a conversation.</td>
+    </tr>
+    <tr>
+      <td>Clicks an email or telephone link</td>
+      <td>Contact click event</td>
+      <td>Shows an attempt to contact the business.</td>
+    </tr>
+    <tr>
+      <td>Successfully submits a contact form</td>
+      <td><code>generate_lead</code> event</td>
+      <td>Records a lead-generation action.</td>
+    </tr>
+    <tr>
+      <td>Becomes a paying customer</td>
+      <td>Qualified-sale or revenue event</td>
+      <td>Measures business outcomes beyond the initial enquiry.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Do not automatically count every WhatsApp button click as a lead. A click shows an attempt to contact you; it does not prove that a conversation started or that the visitor became a qualified prospect.</p>
+
+<h3 id="set-up-the-generate_lead-event">Set up the generate_lead event</h3>
+
+<p>Google recommends the <code>generate_lead</code> event for measuring lead generation, such as a successful form submission.</p>
+
+<p>A practical setup involves:</p>
+
+<ol>
+  <li>Make sure your website has GA4 measurement installed correctly.</li>
+  <li>Configure an event that fires when a specific contact form is successfully submitted.</li>
+  <li>Use the recommended <code>generate_lead</code> event name where appropriate.</li>
+  <li>Mark the event as a key event in Google Analytics.</li>
+  <li>Test the event using Realtime reports or DebugView.</li>
+  <li>Check the reports after data has been collected.</li>
+</ol>
+
+<p>Where possible, trigger the event only after your website receives a successful form-submission confirmation. A click on the Submit button is not enough, because validation errors or a failed request could prevent the lead from being saved.</p>
+
+<p>Google's official instructions explain how to configure a lead-form event and mark it as a key event. See <a href="https://support.google.com/analytics/answer/12946393" target="_blank" rel="noopener noreferrer">How to measure key events with Google Analytics</a>.</p>
+
+<h3 id="why-this-matters">Why this matters</h3>
+
+<p>Consider a fictional business website that receives 1,000 visits in a month.</p>
+
+<p>Suppose 15 visitors successfully submit its enquiry form. The website has generated 15 recorded leads, and the owner can investigate which pages and traffic sources contributed to those enquiries.</p>
+
+<p>Without lead tracking, the business may only see page views and sessions. It cannot reliably distinguish an article that attracts casual readers from a page that attracts potential customers.</p>
+
+<p>The example is illustrative, not a conversion benchmark.</p>
+
+<h2 id="8-can-you-see-ai-search-traffic-in-google-analytics">8. Can You See AI Search Traffic in Google Analytics?</h2>
+
+<p>Yes, Google Search visits can appear in your analytics data, but there is an important reporting distinction.</p>
+
+<p>Search Console's Generative AI performance report specifically measures clicks and impressions from supported Google Search AI features. Google Analytics measures on-site events and traffic according to its own collection and attribution methods.</p>
+
+<p>Do not expect every Search Console AI click to match a Google Analytics session or lead exactly. Differences can arise from browser privacy settings, consent choices, blocked analytics scripts, reporting delays, attribution rules and the way visits are counted.</p>
+
+<p>Google's documentation explains that the HTTP referrer generally identifies the Google domain, not the exact search query. It also explains why some visits have no visible referrer and why analytics and Search Console totals may differ.</p>
+
+<p>There is a special <code>googsrc=ai-uk</code> URL parameter for certain organic clicks from Google Search generative AI features by users in the United Kingdom. This parameter should not be assumed to identify all AI-search traffic worldwide.</p>
+
+<p>Read <a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic/" target="_blank" rel="noopener noreferrer">Google's guide to identifying Search traffic in analytics and server logs</a>.</p>
+
+<p>A practical reporting approach is to use Search Console to identify which pages receive AI-search visibility and clicks, then use Analytics to evaluate the behaviour and lead-generation performance of those pages. Compare trends over the same date ranges, while remembering that the reports are not a perfect one-to-one record of individual journeys.</p>
+
+<h2 id="9-how-to-improve-pages-that-appear-in-googles-ai-search">9. How to Improve Pages That Appear in Google's AI Search</h2>
+
+<p>After identifying your strongest and weakest pages, focus on improving the content and experience rather than chasing shortcuts.</p>
+
+<h3 id="publish-useful-original-information">Publish useful, original information</h3>
+
+<p>Google's current guidance emphasizes useful, reliable, people-first content that provides value beyond what readers can find everywhere else.</p>
+
+<p>For example, a web development agency should not publish another generic article explaining what a website is. It can create a more useful guide that explains how to plan a multi-branch inventory workflow, diagnose a slow Laravel application or choose the right checkout approach for a particular business.</p>
+
+<p>Whenever possible, include genuine examples, original screenshots, practical calculations, technical explanations and lessons learned from real work that you are permitted to share.</p>
+
+<h3 id="answer-the-question-clearly-before-adding-extra-detail">Answer the question clearly before adding extra detail</h3>
+
+<p>Use descriptive headings, short introductory answers, meaningful examples and well-organized sections.</p>
+
+<p>A reader asking "Why is my website slow on mobile?" should be able to find the main causes quickly, understand what to check and discover when professional technical help may be necessary.</p>
+
+<h3 id="maintain-strong-technical-seo-foundations">Maintain strong technical SEO foundations</h3>
+
+<p>Make sure important pages are indexable, crawlable, fast and usable on mobile devices.</p>
+
+<p>Review:</p>
+
+<ul>
+  <li>Page titles and meta descriptions.</li>
+  <li>Canonical URLs and duplicate pages.</li>
+  <li>Internal links between related articles and services.</li>
+  <li>Mobile layout and usability.</li>
+  <li>Image dimensions and file sizes.</li>
+  <li>JavaScript rendering and content accessibility.</li>
+  <li>Core Web Vitals and server response time.</li>
+</ul>
+
+<p>Do not assume that adding a special AI schema or an <code>llms.txt</code> file will make your site appear in Google's AI answers. Google's current documentation says there is no special schema markup required for generative AI search. Normal SEO foundations and useful content remain important.</p>
+
+<p>Structured data can still help with eligibility for relevant rich results in standard Google Search, so use it accurately where appropriate.</p>
+
+<h3 id="use-relevant-original-images-and-videos">Use relevant original images and videos</h3>
+
+<p>Google's December 1 guidance also highlights multimodal search. Google reported that one in five AI Mode searches globally use voice, images or documents as part of the search input.</p>
+
+<p>Where the subject benefits from visual explanation, add original diagrams, product images, screenshots or useful videos. For instance, a software agency can show a genuine workflow diagram explaining how an inventory system updates stock after a sale.</p>
+
+<p>Do not add decorative images merely to increase page length. Every visual should help explain something.</p>
+
+<h3 id="update-pages-when-the-facts-change">Update pages when the facts change</h3>
+
+<p>When a page discusses software versions, pricing, regulations, APIs or platform capabilities, revisit it when important information changes.</p>
+
+<p>Preserve useful URLs and update the content accurately instead of creating a new duplicate page for every small change.</p>
+
+<h2 id="10-a-simple-30-day-plan-to-improve-your-search-traffic-and-leads">10. A Simple 30-Day Plan to Improve Your Search Traffic and Leads</h2>
+
+<p>You do not need to change your entire website in one day. Start with the pages that already have visibility or serve your most valuable services.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Period</th>
+      <th>Priority</th>
+      <th>Tasks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Days 1–7</td>
+      <td>Measurement</td>
+      <td>Review Search Console AI clicks, impressions and CTR. Confirm GA4 is collecting the important lead events.</td>
+    </tr>
+    <tr>
+      <td>Days 8–14</td>
+      <td>Page improvements</td>
+      <td>Identify high-impression pages, improve unclear titles, refresh outdated information and strengthen useful content.</td>
+    </tr>
+    <tr>
+      <td>Days 15–21</td>
+      <td>Conversion journey</td>
+      <td>Improve service-page messaging, add contextual internal links, check calls to action and test enquiry forms.</td>
+    </tr>
+    <tr>
+      <td>Days 22–30</td>
+      <td>Content opportunities</td>
+      <td>Use rising query groups where available, create one or two valuable supporting resources and review the lead data.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>At the end of the month, compare the same reporting periods and look beyond total visits. Review which pages gained clicks, which pages generated enquiries and which services attracted the most relevant prospects.</p>
+
+<h2 id="11-what-if-your-business-needs-better-reporting-or-website-optimization">11. What If Your Business Needs Better Reporting or Website Optimization?</h2>
+
+<p>As a website grows, it can become difficult to understand performance using scattered reports, manual spreadsheets and disconnected tools.</p>
+
+<p>You may need more than a standard analytics report when your business wants to understand:</p>
+
+<ul>
+  <li>Which website pages attract the most qualified visitors.</li>
+  <li>Which services receive the most enquiry activity.</li>
+  <li>Which forms and contact methods generate actual leads.</li>
+  <li>How marketing performance changes over time.</li>
+  <li>Which technical issues are affecting the visitor experience.</li>
+  <li>How different data sources contribute to business decisions.</li>
+</ul>
+
+<p>A custom reporting dashboard can bring supported data sources together into a more useful business view. It can include selected KPIs, filters, charts, exports and user permissions. The exact integrations depend on the data source's available access and API capabilities.</p>
+
+<p>For many smaller businesses, however, improving existing Search Console and Analytics configuration is enough. A custom dashboard should solve a real reporting problem, not add another tool that nobody uses.</p>
+
+<h2 id="12-how-lishaq-solutions-can-help-turn-website-visits-into-opportunities">12. How Lishaq Solutions Can Help Turn Website Visits Into Opportunities</h2>
+
+<p>Getting visitors to a website is only one part of growing an online business. The site must also communicate the value of the business, provide a good experience and make it easy for the right visitors to take the next step.</p>
+
+<p><strong>Lishaq Solutions</strong> develops websites, custom business applications and dashboards for businesses that need more from their digital systems.</p>
+
+<p>Depending on your requirements, we can help with:</p>
+
+<ul>
+  <li><strong>Website optimization:</strong> Improve technical structure, page performance, mobile experience and SEO foundations.</li>
+  <li><strong>Landing page development:</strong> Build focused pages with clear messaging, relevant calls to action and lead-capture forms.</li>
+  <li><strong>Custom analytics dashboards:</strong> Organize supported business data into useful reports and KPIs.</li>
+  <li><strong>Laravel and PHP development:</strong> Build or improve the applications and integrations that support your business operations.</li>
+  <li><strong>Admin dashboards and internal tools:</strong> Bring important workflows and business information into one place.</li>
+</ul>
+
+<p>Explore our <a href="/services/website-optimization/">website speed and performance optimization service</a>, <a href="/services/landing-page-design/">landing page design service</a> and <a href="/services/admin-dashboards/">custom admin dashboard development</a>.</p>
+
+<p>We do not promise a specific Google ranking, a guaranteed AI search mention or a fixed number of enquiries. Search visibility depends on Google's systems, competition, content quality and many other factors. Our focus is on building and improving the website, tracking and technical foundations that a business can control.</p>
+
+<p><strong>Already getting website visits but not enough enquiries?</strong> <a href="/contact/">Contact Lishaq Solutions</a> and share your website URL, the service or product you want to sell, and the problem you are facing. We can discuss whether your next improvement should be better landing pages, technical optimization, lead tracking or a custom reporting dashboard.</p>
+
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+
+<h3 id="what-is-the-new-google-search-console-ai-report">What is the new Google Search Console AI report?</h3>
+
+<p>It is the Generative AI performance report in Search Console. It measures how your website performs in supported AI search features such as AI Overviews and AI Mode. On 1 December 2026, Google added clicks and CTR to the existing impression reporting.</p>
+
+<h3 id="can-google-search-console-show-clicks-from-ai-overviews">Can Google Search Console show clicks from AI Overviews?</h3>
+
+<p>Yes. The Generative AI performance report includes clicks, impressions and CTR from supported Google Search generative AI features, including AI Overviews and AI Mode.</p>
+
+<h3 id="can-i-see-individual-ai-search-queries">Can I see individual AI search queries?</h3>
+
+<p>Not necessarily. Google groups semantically similar AI search queries in Search Console Insights to protect searchers' privacy. The new query-group card also rolls out gradually, and impression-share information is displayed in percentage ranges for eligible groups.</p>
+
+<h3 id="does-the-ai-performance-report-include-chatgpt-or-the-gemini-app">Does the AI performance report include ChatGPT or the Gemini app?</h3>
+
+<p>No. The Search report covers supported generative AI features within Google Search, including AI Overviews and AI Mode. It does not include the Gemini app or other non-Search Google products. Discover has a separate generative AI performance report.</p>
+
+<h3 id="why-cant-i-see-the-ai-performance-report">Why can't I see the AI performance report?</h3>
+
+<p>Google says the report may not appear when a property has not received enough impressions from supported AI search features. Check that your property is verified and has not been excluded from those features. The Insights query-group card and property-group features also have gradual rollouts.</p>
+
+<h3 id="does-a-high-number-of-ai-search-impressions-mean-more-website-visitors">Does a high number of AI search impressions mean more website visitors?</h3>
+
+<p>No. Impressions measure how often links to your website were shown in supported AI search features. Clicks measure users who actually clicked through to the site. Review both metrics rather than treating impressions as visits.</p>
+
+<h3 id="how-do-i-measure-leads-from-organic-search-traffic">How do I measure leads from organic search traffic?</h3>
+
+<p>Use Google Analytics 4 to measure meaningful actions such as successful enquiry-form submissions. Google recommends the <code>generate_lead</code> event for lead generation. Mark the event as a key event so you can evaluate how different traffic channels contribute to your business goals.</p>
+
+<h3 id="can-i-track-whatsapp-clicks-and-contact-form-submissions-separately">Can I track WhatsApp clicks and contact form submissions separately?</h3>
+
+<p>Yes. Configure separate analytics events for WhatsApp clicks, telephone or email links, and successful form submissions. Treat contact-button clicks as engagement activity, not as confirmed leads.</p>
+
+<h3 id="does-my-website-need-special-geo-or-ai-schema-to-appear-in-ai-overviews">Does my website need special GEO or AI schema to appear in AI Overviews?</h3>
+
+<p>Google says there is no special schema.org markup required for generative AI search. Continue following normal SEO fundamentals, keep your content useful and accurate, and make sure important pages can be crawled and indexed.</p>
+
+<h3 id="can-a-slow-website-affect-visitors-who-arrive-from-ai-search-results">Can a slow website affect visitors who arrive from AI search results?</h3>
+
+<p>A slow or difficult-to-use landing page can create a poor experience regardless of the traffic source. Review mobile usability, loading performance, content readability and the contact journey.</p>
+
+<h3 id="can-i-build-a-custom-dashboard-to-monitor-my-website-leads">Can I build a custom dashboard to monitor my website leads?</h3>
+
+<p>Yes, a custom dashboard can organize supported analytics and business data into selected KPIs, charts and reports. The available integrations depend on the source systems and their access methods. For simpler websites, the standard Search Console and Analytics reports may be sufficient.</p>
+
+<h2 id="official-sources-and-further-reading">Official Sources and Further Reading</h2>
+
+<ul>
+  <li><a href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener noreferrer">Google Search Central — New AI Search Clicks, CTR, Query Groups and Property Group Reporting (1 December 2026)</a></li>
+  <li><a href="https://support.google.com/webmasters/answer/16984139" target="_blank" rel="noopener noreferrer">Google Search Console Help — Generative AI Performance Report for Search</a></li>
+  <li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">Google Search Central — Optimizing Websites for Generative AI Features</a></li>
+  <li><a href="https://developers.google.com/search/blog/2026/12/the-ai-search-conversation" target="_blank" rel="noopener noreferrer">Google Search Central — How to Be Heard Within the AI Search Conversation (1 December 2026)</a></li>
+  <li><a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic/" target="_blank" rel="noopener noreferrer">Google Search Central — Identify Google Search Traffic in Analytics and Server Logs</a></li>
+  <li><a href="https://support.google.com/analytics/answer/12946393" target="_blank" rel="noopener noreferrer">Google Analytics Help — How to Measure Key Events</a></li>
+  <li><a href="https://support.google.com/analytics/answer/13128484" target="_blank" rel="noopener noreferrer">Google Analytics Help — Mark Events as Key Events</a></li>
+</ul>
+                    </div>
+
+                    <div class="article-bottom-cta">
+
+                        <h2>
+                            Need something similar built?
+                        </h2>
+
+                        <p>
+                            We help businesses build
+                            reliable websites, dashboards,
+                            automation, APIs and custom
+                            software systems.
+                        </p>
+
+                        <a
+                            href="/contact/"
+                            class="btn btn-primary"
+                        >
+                            Discuss your project
+                            <span aria-hidden="true">
+                                →
+                            </span>
+                        </a>
+
+                    </div>
+
+                    
+        <section class="related-articles">
+            <h2>Related articles</h2>
+
+            <div class="related-grid">
+
+                
+                    <a
+                        href="/blog/prepare-ecommerce-store-ai-shopping-agents/"
+                        class="related-card"
+                    >
+
+                        <div class="related-card-category">
+                            E-commerce
+                        </div>
+
+                        <h3>
+                            AI Shopping Agents Are Changing E-commerce: How to Prepare Your Online Store for 2027
+                        </h3>
+
+                        <div class="related-card-meta">
+                            December 2, 2026
+                        </div>
+
+                    </a>
+                
+                    <a
+                        href="/blog/online-payment-integration-pakistan/"
+                        class="related-card"
+                    >
+
+                        <div class="related-card-category">
+                            E-commerce
+                        </div>
+
+                        <h3>
+                            How to Accept Online Payments in Pakistan (2026): Raast, Wallets &amp; Cards
+                        </h3>
+
+                        <div class="related-card-meta">
+                            November 29, 2026
+                        </div>
+
+                    </a>
+                
+                    <a
+                        href="/blog/reduce-cod-returns-pakistan/"
+                        class="related-card"
+                    >
+
+                        <div class="related-card-category">
+                            E-commerce
+                        </div>
+
+                        <h3>
+                            COD Returns in Pakistan: How to Reduce RTO in 2026
+                        </h3>
+
+                        <div class="related-card-meta">
+                            November 8, 2026
+                        </div>
+
+                    </a>
+                
+
+            </div>
+        </section>
+    
+
+                </div>
+
+                <aside class="article-sidebar">
+
+                    <div class="article-sidebar-inner">
+
+                        <div class="article-toc">
+
+                            <div class="article-toc-title">
+                                Table of contents
+                            </div>
+
+                            <nav
+                                id="articleToc"
+                                aria-label="Table of contents"
+                            ></nav>
+
+                        </div>
+
+                        <div class="article-sidebar-card">
+
+                            <h3>
+                                Have a similar problem?
+                            </h3>
+
+                            <p>
+                                Let us turn your
+                                technical challenge
+                                into reliable software.
+                            </p>
+
+                            <a
+                                href="/contact/"
+                                class="btn btn-primary"
+                            >
+                                Start a conversation
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </article>
+    
+</div>
+</main>
+
+
+    <div id="footer"></div>
+
+
+    <script src="/js/components.js"></script>
+    <script src="/js/config.js"></script>
+    <script src="/js/dynamic.js"></script>
+    <script src="/js/main.min.js"></script>
+
+    <!-- Shared blog data/cache layer -->
+    <script src="/js/blog-data.js"></script>
+
+    <!-- Article loader -->
+    <script src="/js/blog-article.js"></script>
+
+<script>
+window.CURRENT_BLOG = {"slug":"google-search-console-ai-report-2026","title":"Google Search Console AI Report: Track AI Clicks \u0026 Leads in 2026","excerpt":"Google has added clicks and CTR to its AI search performance reporting. Learn how to find traffic from AI Overviews and AI Mode, identify pages that attract visitors, measure real enquiries in Google Analytics, and improve your website's ability to convert traffic into customers.","content":"\u003cp\u003eYour website is getting impressions in Google Search. Perhaps visitors are also arriving from AI-generated search results. But there is a problem: you cannot confidently answer three important questions.\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eAre people actually clicking your website when it appears in Google's AI search results?\u003c/li\u003e\n  \u003cli\u003eWhich pages are attracting those visitors?\u003c/li\u003e\n  \u003cli\u003eAre those visitors becoming enquiries, customers or sales?\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eOn \u003cstrong\u003e1 December 2026\u003c/strong\u003e, Google announced a major improvement to Search Console's generative AI performance reporting: website owners can now see clicks and click-through rate (CTR), in addition to impressions, from supported AI experiences in Google Search.\u003c/p\u003e\n\n\u003cp\u003eGoogle is also introducing query groups and impression-share information in Search Console Insights, helping website owners understand the broader topics that lead to their content appearing in AI-powered search results.\u003c/p\u003e\n\n\u003cp\u003eThis matters because visibility, website traffic and business leads are three different things. A website can appear in AI-generated answers without receiving a click. It can receive clicks without generating enquiries. And it can receive enquiries without having a reliable way to measure which pages produced them.\u003c/p\u003e\n\n\u003cp\u003eIn this guide, you will learn how to use Google's new AI search reporting, identify the pages worth improving, measure genuine leads with Google Analytics 4 (GA4), and build a practical plan to turn more search visibility into business opportunities.\u003c/p\u003e\n\n\u003ch2\u003e1. What Did Google Change on 1 December 2026?\u003c/h2\u003e\n\n\u003cp\u003eGoogle announced four Search Console improvements on 1 December 2026. They are designed to help website owners, publishers, brands and creators understand how people discover their content across Google's AI search experiences and other online properties.\u003c/p\u003e\n\n\u003ch3\u003eUpdate 1: AI search reports now include clicks and CTR\u003c/h3\u003e\n\n\u003cp\u003ePreviously, the generative AI performance reports focused on impressions. Google has now added two important metrics:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003e\u003cstrong\u003eClicks:\u003c/strong\u003e How many times someone clicked a link to your website from a supported generative AI feature in Google Search.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eCTR:\u003c/strong\u003e The percentage of impressions that resulted in clicks.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eYou can view clicks, impressions and CTR in the same report, making it easier to identify pages that receive visibility and pages that actually attract visitors.\u003c/p\u003e\n\n\u003ch3\u003eUpdate 2: AI search query groups and impression share\u003c/h3\u003e\n\n\u003cp\u003eGoogle is adding a new Generative AI features card to the Queries leading to your site section of Search Console Insights.\u003c/p\u003e\n\n\u003cp\u003eRather than showing every individual conversational search query, Google groups semantically similar queries together. These groups can be categorized as top, trending up or trending down.\u003c/p\u003e\n\n\u003cp\u003eFor each eligible group, the report can show:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eTotal impressions earned by your property across the queries in the group.\u003c/li\u003e\n  \u003cli\u003eImpression share, which represents how often your property was linked in generative AI responses for that query group.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eGoogle uses grouped queries partly to protect searchers' privacy. Impression share is displayed in percentage ranges rather than as an exact percentage, and only for query groups with more than 100 impressions. The Insights card is rolling out gradually, so it may not appear in every Search Console property immediately.\u003c/p\u003e\n\n\u003ch3\u003eUpdate 3: AI search reporting for social and video platforms\u003c/h3\u003e\n\n\u003cp\u003eVerified platform properties can also receive generative AI performance reporting for supported content from platforms such as YouTube, Instagram, TikTok and X.\u003c/p\u003e\n\n\u003cp\u003eThis is useful for businesses that publish across their website and social channels. It provides another way to understand how different content properties appear in Google's AI search experiences.\u003c/p\u003e\n\n\u003ch3\u003eUpdate 4: A combined view of related website and social properties\u003c/h3\u003e\n\n\u003cp\u003eGoogle is gradually introducing property groups for related verified website and platform properties. The goal is to provide a unified overview of search performance and generative AI visibility across those properties.\u003c/p\u003e\n\n\u003cp\u003eThis can help businesses that publish on several platforms understand their broader presence without examining every property in isolation.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eOfficial announcement:\u003c/strong\u003e \u003ca href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Central — Deeper Insights into Search Generative AI and Property Group Performance in Search Console (1 December 2026)\u003c/a\u003e.\u003c/p\u003e\n\n\u003ch2\u003e2. What Is the Google Search Console AI Performance Report?\u003c/h2\u003e\n\n\u003cp\u003eThe Generative AI performance report is a Search Console report that shows how your website performs in supported AI-powered features within Google Search.\u003c/p\u003e\n\n\u003cp\u003eGoogle had already rolled out the report worldwide by 31 August 2026. The December 1 update added clicks and CTR to the existing reporting.\u003c/p\u003e\n\n\u003cp\u003eThe Search report covers two experiences:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003e\u003cstrong\u003eAI Overviews:\u003c/strong\u003e AI-generated summaries that can appear within Google Search results, with links to relevant web sources.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eAI Mode:\u003c/strong\u003e Google's conversational AI search experience, where people can explore questions and follow-up topics.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eGoogle Discover has a separate generative AI performance report. The Search report does not include activity from the Gemini app, other non-Search Google products or active Search Labs experiments.\u003c/p\u003e\n\n\u003cp\u003eThis distinction is important. A click from an AI Overview in Google Search is not the same measurement as a visit from ChatGPT, Gemini or another AI assistant.\u003c/p\u003e\n\n\u003cp\u003eYou can open the report through Google's \u003ca href=\"https://support.google.com/webmasters/answer/16984139\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eofficial Generative AI performance report guide\u003c/a\u003e.\u003c/p\u003e\n\n\u003ch2\u003e3. Understand the Three Metrics Before Making SEO Decisions\u003c/h2\u003e\n\n\u003cp\u003eOne of the biggest mistakes website owners make is looking at a single number and assuming they understand their performance.\u003c/p\u003e\n\n\u003cp\u003eThese three metrics answer different questions.\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003eMetric\u003c/th\u003e\n      \u003cth\u003eWhat it means\u003c/th\u003e\n      \u003cth\u003eWhat it tells your business\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eImpressions\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eHow often links to your website were shown in supported Google AI search features.\u003c/td\u003e\n      \u003ctd\u003eYour website is receiving visibility in those experiences.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eClicks\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eHow many times users clicked through to your website.\u003c/td\u003e\n      \u003ctd\u003eYour content attracted actual visits from those AI search results.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003e\u003cstrong\u003eCTR\u003c/strong\u003e\u003c/td\u003e\n      \u003ctd\u003eClicks divided by impressions, expressed as a percentage.\u003c/td\u003e\n      \u003ctd\u003eThe proportion of recorded impressions that produced clicks.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003ch3\u003eA simple example\u003c/h3\u003e\n\n\u003cp\u003eImagine that one of your website pages receives the following hypothetical results from Google AI search features during a reporting period:\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003eMetric\u003c/th\u003e\n      \u003cth\u003eIllustrative result\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eImpressions\u003c/td\u003e\n      \u003ctd\u003e12,000\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eClicks\u003c/td\u003e\n      \u003ctd\u003e96\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eCTR\u003c/td\u003e\n      \u003ctd\u003e0.8%\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eThe calculation is:\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eCTR = (Clicks ÷ Impressions) × 100\u003c/strong\u003e\u003c/p\u003e\n\n\u003cp\u003eIn this example, 96 divided by 12,000 and multiplied by 100 equals 0.8%.\u003c/p\u003e\n\n\u003cp\u003eThis is an example for explaining the calculation, not an industry average or an expected performance benchmark.\u003c/p\u003e\n\n\u003cp\u003eIt tells you that the page received 96 clicks from 12,000 reported impressions. It does not tell you whether those 96 visitors read the page, contacted your business or purchased anything.\u003c/p\u003e\n\n\u003cp\u003eThat requires a second layer of measurement.\u003c/p\u003e\n\n\u003ch2\u003e4. How to Open the New AI Search Report in Google Search Console\u003c/h2\u003e\n\n\u003cp\u003eFollow these steps to start examining your website's performance.\u003c/p\u003e\n\n\u003ch3\u003eStep 1: Verify your website in Search Console\u003c/h3\u003e\n\n\u003cp\u003eOpen \u003ca href=\"https://search.google.com/search-console\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Console\u003c/a\u003e and select the verified property for your website.\u003c/p\u003e\n\n\u003cp\u003eIf you have not verified your website yet, complete the verification process first. A verified property allows you to access the Search Console reports available for that website.\u003c/p\u003e\n\n\u003ch3\u003eStep 2: Open the Generative AI performance report\u003c/h3\u003e\n\n\u003cp\u003eUse the direct report link in Google's official \u003ca href=\"https://support.google.com/webmasters/answer/16984139\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGenerative AI performance report documentation\u003c/a\u003e.\u003c/p\u003e\n\n\u003cp\u003eThe report displays the performance of your website in supported AI features on Google Search.\u003c/p\u003e\n\n\u003ch3\u003eStep 3: Select the metrics you want to inspect\u003c/h3\u003e\n\n\u003cp\u003eChoose the metrics above the chart:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eTotal clicks.\u003c/li\u003e\n  \u003cli\u003eTotal impressions.\u003c/li\u003e\n  \u003cli\u003eAverage CTR.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eLook at how they change over time. A rising impression count does not necessarily mean your website is gaining more visitors. Check whether clicks are increasing too.\u003c/p\u003e\n\n\u003ch3\u003eStep 4: Examine your pages\u003c/h3\u003e\n\n\u003cp\u003eUse the Pages dimension to identify the URLs receiving clicks and impressions from Google's generative AI search features.\u003c/p\u003e\n\n\u003cp\u003eLook for pages that:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eReceive impressions consistently.\u003c/li\u003e\n  \u003cli\u003eHave a relatively high CTR.\u003c/li\u003e\n  \u003cli\u003eAre gaining clicks over time.\u003c/li\u003e\n  \u003cli\u003eRepresent services, products or topics important to your business.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003ch3\u003eStep 5: Compare countries, devices and dates\u003c/h3\u003e\n\n\u003cp\u003eSearch Console lets you examine the report using different dimensions, including pages, countries, dates and devices.\u003c/p\u003e\n\n\u003cp\u003eFor example, you may discover that a particular article is attracting more mobile clicks or that a service page receives visibility in a country where you want more customers.\u003c/p\u003e\n\n\u003cp\u003eThe report also provides a search-type filter for text-based and multimodal web searches. Use these filters to understand which parts of your website are attracting attention.\u003c/p\u003e\n\n\u003ch3\u003eStep 6: Explore query groups in Search Console Insights\u003c/h3\u003e\n\n\u003cp\u003eOpen \u003ca href=\"https://search.google.com/search-console\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eSearch Console\u003c/a\u003e and examine the Insights report, particularly the Queries leading to your site section.\u003c/p\u003e\n\n\u003cp\u003eWhen the new Generative AI features card is available for your property, review:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eTop query groups.\u003c/li\u003e\n  \u003cli\u003eTrending-up query groups.\u003c/li\u003e\n  \u003cli\u003eTrending-down query groups.\u003c/li\u003e\n  \u003cli\u003eImpression share for eligible groups.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eThis can help you identify topics your audience is exploring and areas where your website may need more useful content.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eImportant:\u003c/strong\u003e The new query-group card is rolling out gradually. Do not assume something is broken if you cannot see it yet. Also, a property needs sufficient AI search impressions for the performance report to display useful data.\u003c/p\u003e\n\n\u003ch2\u003e5. What Your AI Search Results Are Telling You\u003c/h2\u003e\n\n\u003cp\u003eNow comes the interesting part: using the numbers to decide what to improve.\u003c/p\u003e\n\n\u003cp\u003eHere are common patterns and the practical actions they suggest.\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003eWhat you notice\u003c/th\u003e\n      \u003cth\u003ePossible explanation\u003c/th\u003e\n      \u003cth\u003eWhat to do next\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eHigh impressions, few clicks\u003c/td\u003e\n      \u003ctd\u003eYour content is being shown, but users are not clicking frequently.\u003c/td\u003e\n      \u003ctd\u003eReview the search intent, page title, description and the additional value offered by the page.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eClicks are increasing, but enquiries are not.\u003c/td\u003e\n      \u003ctd\u003eVisitors may not find a relevant next step or may not trust the page enough to contact you.\u003c/td\u003e\n      \u003ctd\u003eImprove the landing page, service relevance, contact options and lead tracking.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eOne page consistently gets AI search clicks.\u003c/td\u003e\n      \u003ctd\u003eThe page may satisfy a recurring audience need.\u003c/td\u003e\n      \u003ctd\u003eImprove it carefully and publish genuinely useful related content.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eImpression share is low for an important topic.\u003c/td\u003e\n      \u003ctd\u003eYour property appears in only a smaller portion of the eligible AI responses for that query group.\u003c/td\u003e\n      \u003ctd\u003eIdentify missing questions, outdated information and opportunities to provide stronger expertise.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eClicks come from unexpected countries.\u003c/td\u003e\n      \u003ctd\u003eYour content may attract interest from people outside your intended market.\u003c/td\u003e\n      \u003ctd\u003eReview audience relevance, location-specific messaging and your service coverage.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eDo not assume that low AI-search CTR automatically means your title is bad. An AI response may already answer a user's question, so the user may not need to visit the source. Compare CTR with the page's purpose, business value and other traffic sources before changing anything.\u003c/p\u003e\n\n\u003ch2\u003e6. How to Turn AI Search Clicks Into Real Business Leads\u003c/h2\u003e\n\n\u003cp\u003eThis is where many websites lose opportunities.\u003c/p\u003e\n\n\u003cp\u003eThey focus on ranking, impressions and traffic but forget to build a clear journey from the first visit to the next business action.\u003c/p\u003e\n\n\u003cp\u003eImagine someone finds your website through an AI-generated search response after asking Google how to improve an old business website.\u003c/p\u003e\n\n\u003cp\u003eThe visitor opens your article. What happens next?\u003c/p\u003e\n\n\u003cp\u003eIf the article provides information but does not help the reader understand what to do, the visitor may leave without exploring your services.\u003c/p\u003e\n\n\u003cp\u003eA better page gives the visitor a useful next step that matches the problem they came to solve.\u003c/p\u003e\n\n\u003ch3\u003eStep 1: Match the landing page to the visitor's question\u003c/h3\u003e\n\n\u003cp\u003eSomeone searching for Laravel performance help should not land on a generic company homepage with no mention of Laravel.\u003c/p\u003e\n\n\u003cp\u003eSomeone searching for a custom inventory system should be directed towards an inventory solution, not an unrelated article about artificial intelligence.\u003c/p\u003e\n\n\u003cp\u003eCreate clear connections between your articles and the relevant service pages.\u003c/p\u003e\n\n\u003ch3\u003eStep 2: Make your value clear immediately\u003c/h3\u003e\n\n\u003cp\u003eWhen someone opens a service page, they should quickly understand:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eWhat problem the service solves.\u003c/li\u003e\n  \u003cli\u003eWho the service is designed for.\u003c/li\u003e\n  \u003cli\u003eWhat the development process involves.\u003c/li\u003e\n  \u003cli\u003eWhich features or outcomes they can expect.\u003c/li\u003e\n  \u003cli\u003eHow they can discuss their requirements.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eA visitor should not need to search through multiple pages just to discover what your business offers.\u003c/p\u003e\n\n\u003ch3\u003eStep 3: Give visitors a useful next action\u003c/h3\u003e\n\n\u003cp\u003eChoose a primary call to action that matches the page's purpose.\u003c/p\u003e\n\n\u003cp\u003eExamples include:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eRequest a website assessment.\u003c/li\u003e\n  \u003cli\u003eDiscuss a custom software project.\u003c/li\u003e\n  \u003cli\u003eGet an estimate for a Laravel application.\u003c/li\u003e\n  \u003cli\u003eExplore an inventory management solution.\u003c/li\u003e\n  \u003cli\u003eAsk about a website performance issue.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eA clear call to action is more useful than placing several unrelated buttons on every screen.\u003c/p\u003e\n\n\u003ch3\u003eStep 4: Build confidence before asking for contact information\u003c/h3\u003e\n\n\u003cp\u003ePeople hesitate to contact a development agency when they are unsure about the quality of work, the development process or the likely cost.\u003c/p\u003e\n\n\u003cp\u003eHelp them make an informed decision by showing:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eRelevant project examples and portfolio screenshots.\u003c/li\u003e\n  \u003cli\u003eThe technologies and platforms you work with.\u003c/li\u003e\n  \u003cli\u003eYour development and communication process.\u003c/li\u003e\n  \u003cli\u003eCommon project questions and realistic limitations.\u003c/li\u003e\n  \u003cli\u003eClear contact information and response expectations.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eUse genuine examples and real capabilities. Do not invent customers, testimonials, certifications or performance statistics.\u003c/p\u003e\n\n\u003ch3\u003eStep 5: Make the contact process easy\u003c/h3\u003e\n\n\u003cp\u003eYour contact form should ask for the information needed to understand a project, without making the visitor complete an unnecessarily long questionnaire.\u003c/p\u003e\n\n\u003cp\u003eFor example, a software development enquiry could ask for a name, email address, service requirement and a short description of the problem.\u003c/p\u003e\n\n\u003cp\u003eMake sure the form works on mobile, displays useful validation messages and confirms when the submission has actually been received by your system.\u003c/p\u003e\n\n\u003ch2\u003e7. Use Google Analytics 4 to Measure Real Enquiries\u003c/h2\u003e\n\n\u003cp\u003eSearch Console and Google Analytics serve different purposes.\u003c/p\u003e\n\n\u003cp\u003eSearch Console helps you understand how people find and click your website through Google Search. Google Analytics helps you understand what visitors do after arriving.\u003c/p\u003e\n\n\u003cp\u003eFor a business website, one of the most important actions to measure is a successful lead submission.\u003c/p\u003e\n\n\u003ch3\u003eWhat should you track?\u003c/h3\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003eVisitor action\u003c/th\u003e\n      \u003cth\u003eSuggested measurement\u003c/th\u003e\n      \u003cth\u003eBusiness meaning\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eVisits a service page\u003c/td\u003e\n      \u003ctd\u003ePage view\u003c/td\u003e\n      \u003ctd\u003eShows interest in a service.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eClicks a WhatsApp link\u003c/td\u003e\n      \u003ctd\u003eWhatsApp click event\u003c/td\u003e\n      \u003ctd\u003eShows an attempt to start a conversation.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eClicks an email or telephone link\u003c/td\u003e\n      \u003ctd\u003eContact click event\u003c/td\u003e\n      \u003ctd\u003eShows an attempt to contact the business.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eSuccessfully submits a contact form\u003c/td\u003e\n      \u003ctd\u003e\u003ccode\u003egenerate_lead\u003c/code\u003e event\u003c/td\u003e\n      \u003ctd\u003eRecords a lead-generation action.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eBecomes a paying customer\u003c/td\u003e\n      \u003ctd\u003eQualified-sale or revenue event\u003c/td\u003e\n      \u003ctd\u003eMeasures business outcomes beyond the initial enquiry.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eDo not automatically count every WhatsApp button click as a lead. A click shows an attempt to contact you; it does not prove that a conversation started or that the visitor became a qualified prospect.\u003c/p\u003e\n\n\u003ch3\u003eSet up the generate_lead event\u003c/h3\u003e\n\n\u003cp\u003eGoogle recommends the \u003ccode\u003egenerate_lead\u003c/code\u003e event for measuring lead generation, such as a successful form submission.\u003c/p\u003e\n\n\u003cp\u003eA practical setup involves:\u003c/p\u003e\n\n\u003col\u003e\n  \u003cli\u003eMake sure your website has GA4 measurement installed correctly.\u003c/li\u003e\n  \u003cli\u003eConfigure an event that fires when a specific contact form is successfully submitted.\u003c/li\u003e\n  \u003cli\u003eUse the recommended \u003ccode\u003egenerate_lead\u003c/code\u003e event name where appropriate.\u003c/li\u003e\n  \u003cli\u003eMark the event as a key event in Google Analytics.\u003c/li\u003e\n  \u003cli\u003eTest the event using Realtime reports or DebugView.\u003c/li\u003e\n  \u003cli\u003eCheck the reports after data has been collected.\u003c/li\u003e\n\u003c/ol\u003e\n\n\u003cp\u003eWhere possible, trigger the event only after your website receives a successful form-submission confirmation. A click on the Submit button is not enough, because validation errors or a failed request could prevent the lead from being saved.\u003c/p\u003e\n\n\u003cp\u003eGoogle's official instructions explain how to configure a lead-form event and mark it as a key event. See \u003ca href=\"https://support.google.com/analytics/answer/12946393\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eHow to measure key events with Google Analytics\u003c/a\u003e.\u003c/p\u003e\n\n\u003ch3\u003eWhy this matters\u003c/h3\u003e\n\n\u003cp\u003eConsider a fictional business website that receives 1,000 visits in a month.\u003c/p\u003e\n\n\u003cp\u003eSuppose 15 visitors successfully submit its enquiry form. The website has generated 15 recorded leads, and the owner can investigate which pages and traffic sources contributed to those enquiries.\u003c/p\u003e\n\n\u003cp\u003eWithout lead tracking, the business may only see page views and sessions. It cannot reliably distinguish an article that attracts casual readers from a page that attracts potential customers.\u003c/p\u003e\n\n\u003cp\u003eThe example is illustrative, not a conversion benchmark.\u003c/p\u003e\n\n\u003ch2\u003e8. Can You See AI Search Traffic in Google Analytics?\u003c/h2\u003e\n\n\u003cp\u003eYes, Google Search visits can appear in your analytics data, but there is an important reporting distinction.\u003c/p\u003e\n\n\u003cp\u003eSearch Console's Generative AI performance report specifically measures clicks and impressions from supported Google Search AI features. Google Analytics measures on-site events and traffic according to its own collection and attribution methods.\u003c/p\u003e\n\n\u003cp\u003eDo not expect every Search Console AI click to match a Google Analytics session or lead exactly. Differences can arise from browser privacy settings, consent choices, blocked analytics scripts, reporting delays, attribution rules and the way visits are counted.\u003c/p\u003e\n\n\u003cp\u003eGoogle's documentation explains that the HTTP referrer generally identifies the Google domain, not the exact search query. It also explains why some visits have no visible referrer and why analytics and Search Console totals may differ.\u003c/p\u003e\n\n\u003cp\u003eThere is a special \u003ccode\u003egoogsrc=ai-uk\u003c/code\u003e URL parameter for certain organic clicks from Google Search generative AI features by users in the United Kingdom. This parameter should not be assumed to identify all AI-search traffic worldwide.\u003c/p\u003e\n\n\u003cp\u003eRead \u003ca href=\"https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic/\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle's guide to identifying Search traffic in analytics and server logs\u003c/a\u003e.\u003c/p\u003e\n\n\u003cp\u003eA practical reporting approach is to use Search Console to identify which pages receive AI-search visibility and clicks, then use Analytics to evaluate the behaviour and lead-generation performance of those pages. Compare trends over the same date ranges, while remembering that the reports are not a perfect one-to-one record of individual journeys.\u003c/p\u003e\n\n\u003ch2\u003e9. How to Improve Pages That Appear in Google's AI Search\u003c/h2\u003e\n\n\u003cp\u003eAfter identifying your strongest and weakest pages, focus on improving the content and experience rather than chasing shortcuts.\u003c/p\u003e\n\n\u003ch3\u003ePublish useful, original information\u003c/h3\u003e\n\n\u003cp\u003eGoogle's current guidance emphasizes useful, reliable, people-first content that provides value beyond what readers can find everywhere else.\u003c/p\u003e\n\n\u003cp\u003eFor example, a web development agency should not publish another generic article explaining what a website is. It can create a more useful guide that explains how to plan a multi-branch inventory workflow, diagnose a slow Laravel application or choose the right checkout approach for a particular business.\u003c/p\u003e\n\n\u003cp\u003eWhenever possible, include genuine examples, original screenshots, practical calculations, technical explanations and lessons learned from real work that you are permitted to share.\u003c/p\u003e\n\n\u003ch3\u003eAnswer the question clearly before adding extra detail\u003c/h3\u003e\n\n\u003cp\u003eUse descriptive headings, short introductory answers, meaningful examples and well-organized sections.\u003c/p\u003e\n\n\u003cp\u003eA reader asking \"Why is my website slow on mobile?\" should be able to find the main causes quickly, understand what to check and discover when professional technical help may be necessary.\u003c/p\u003e\n\n\u003ch3\u003eMaintain strong technical SEO foundations\u003c/h3\u003e\n\n\u003cp\u003eMake sure important pages are indexable, crawlable, fast and usable on mobile devices.\u003c/p\u003e\n\n\u003cp\u003eReview:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003ePage titles and meta descriptions.\u003c/li\u003e\n  \u003cli\u003eCanonical URLs and duplicate pages.\u003c/li\u003e\n  \u003cli\u003eInternal links between related articles and services.\u003c/li\u003e\n  \u003cli\u003eMobile layout and usability.\u003c/li\u003e\n  \u003cli\u003eImage dimensions and file sizes.\u003c/li\u003e\n  \u003cli\u003eJavaScript rendering and content accessibility.\u003c/li\u003e\n  \u003cli\u003eCore Web Vitals and server response time.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eDo not assume that adding a special AI schema or an \u003ccode\u003ellms.txt\u003c/code\u003e file will make your site appear in Google's AI answers. Google's current documentation says there is no special schema markup required for generative AI search. Normal SEO foundations and useful content remain important.\u003c/p\u003e\n\n\u003cp\u003eStructured data can still help with eligibility for relevant rich results in standard Google Search, so use it accurately where appropriate.\u003c/p\u003e\n\n\u003ch3\u003eUse relevant original images and videos\u003c/h3\u003e\n\n\u003cp\u003eGoogle's December 1 guidance also highlights multimodal search. Google reported that one in five AI Mode searches globally use voice, images or documents as part of the search input.\u003c/p\u003e\n\n\u003cp\u003eWhere the subject benefits from visual explanation, add original diagrams, product images, screenshots or useful videos. For instance, a software agency can show a genuine workflow diagram explaining how an inventory system updates stock after a sale.\u003c/p\u003e\n\n\u003cp\u003eDo not add decorative images merely to increase page length. Every visual should help explain something.\u003c/p\u003e\n\n\u003ch3\u003eUpdate pages when the facts change\u003c/h3\u003e\n\n\u003cp\u003eWhen a page discusses software versions, pricing, regulations, APIs or platform capabilities, revisit it when important information changes.\u003c/p\u003e\n\n\u003cp\u003ePreserve useful URLs and update the content accurately instead of creating a new duplicate page for every small change.\u003c/p\u003e\n\n\u003ch2\u003e10. A Simple 30-Day Plan to Improve Your Search Traffic and Leads\u003c/h2\u003e\n\n\u003cp\u003eYou do not need to change your entire website in one day. Start with the pages that already have visibility or serve your most valuable services.\u003c/p\u003e\n\n\u003ctable\u003e\n  \u003cthead\u003e\n    \u003ctr\u003e\n      \u003cth\u003ePeriod\u003c/th\u003e\n      \u003cth\u003ePriority\u003c/th\u003e\n      \u003cth\u003eTasks\u003c/th\u003e\n    \u003c/tr\u003e\n  \u003c/thead\u003e\n  \u003ctbody\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eDays 1–7\u003c/td\u003e\n      \u003ctd\u003eMeasurement\u003c/td\u003e\n      \u003ctd\u003eReview Search Console AI clicks, impressions and CTR. Confirm GA4 is collecting the important lead events.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eDays 8–14\u003c/td\u003e\n      \u003ctd\u003ePage improvements\u003c/td\u003e\n      \u003ctd\u003eIdentify high-impression pages, improve unclear titles, refresh outdated information and strengthen useful content.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eDays 15–21\u003c/td\u003e\n      \u003ctd\u003eConversion journey\u003c/td\u003e\n      \u003ctd\u003eImprove service-page messaging, add contextual internal links, check calls to action and test enquiry forms.\u003c/td\u003e\n    \u003c/tr\u003e\n    \u003ctr\u003e\n      \u003ctd\u003eDays 22–30\u003c/td\u003e\n      \u003ctd\u003eContent opportunities\u003c/td\u003e\n      \u003ctd\u003eUse rising query groups where available, create one or two valuable supporting resources and review the lead data.\u003c/td\u003e\n    \u003c/tr\u003e\n  \u003c/tbody\u003e\n\u003c/table\u003e\n\n\u003cp\u003eAt the end of the month, compare the same reporting periods and look beyond total visits. Review which pages gained clicks, which pages generated enquiries and which services attracted the most relevant prospects.\u003c/p\u003e\n\n\u003ch2\u003e11. What If Your Business Needs Better Reporting or Website Optimization?\u003c/h2\u003e\n\n\u003cp\u003eAs a website grows, it can become difficult to understand performance using scattered reports, manual spreadsheets and disconnected tools.\u003c/p\u003e\n\n\u003cp\u003eYou may need more than a standard analytics report when your business wants to understand:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003eWhich website pages attract the most qualified visitors.\u003c/li\u003e\n  \u003cli\u003eWhich services receive the most enquiry activity.\u003c/li\u003e\n  \u003cli\u003eWhich forms and contact methods generate actual leads.\u003c/li\u003e\n  \u003cli\u003eHow marketing performance changes over time.\u003c/li\u003e\n  \u003cli\u003eWhich technical issues are affecting the visitor experience.\u003c/li\u003e\n  \u003cli\u003eHow different data sources contribute to business decisions.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eA custom reporting dashboard can bring supported data sources together into a more useful business view. It can include selected KPIs, filters, charts, exports and user permissions. The exact integrations depend on the data source's available access and API capabilities.\u003c/p\u003e\n\n\u003cp\u003eFor many smaller businesses, however, improving existing Search Console and Analytics configuration is enough. A custom dashboard should solve a real reporting problem, not add another tool that nobody uses.\u003c/p\u003e\n\n\u003ch2\u003e12. How Lishaq Solutions Can Help Turn Website Visits Into Opportunities\u003c/h2\u003e\n\n\u003cp\u003eGetting visitors to a website is only one part of growing an online business. The site must also communicate the value of the business, provide a good experience and make it easy for the right visitors to take the next step.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eLishaq Solutions\u003c/strong\u003e develops websites, custom business applications and dashboards for businesses that need more from their digital systems.\u003c/p\u003e\n\n\u003cp\u003eDepending on your requirements, we can help with:\u003c/p\u003e\n\n\u003cul\u003e\n  \u003cli\u003e\u003cstrong\u003eWebsite optimization:\u003c/strong\u003e Improve technical structure, page performance, mobile experience and SEO foundations.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eLanding page development:\u003c/strong\u003e Build focused pages with clear messaging, relevant calls to action and lead-capture forms.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eCustom analytics dashboards:\u003c/strong\u003e Organize supported business data into useful reports and KPIs.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eLaravel and PHP development:\u003c/strong\u003e Build or improve the applications and integrations that support your business operations.\u003c/li\u003e\n  \u003cli\u003e\u003cstrong\u003eAdmin dashboards and internal tools:\u003c/strong\u003e Bring important workflows and business information into one place.\u003c/li\u003e\n\u003c/ul\u003e\n\n\u003cp\u003eExplore our \u003ca href=\"/services/website-optimization/\"\u003ewebsite speed and performance optimization service\u003c/a\u003e, \u003ca href=\"/services/landing-page-design/\"\u003elanding page design service\u003c/a\u003e and \u003ca href=\"/services/admin-dashboards/\"\u003ecustom admin dashboard development\u003c/a\u003e.\u003c/p\u003e\n\n\u003cp\u003eWe do not promise a specific Google ranking, a guaranteed AI search mention or a fixed number of enquiries. Search visibility depends on Google's systems, competition, content quality and many other factors. Our focus is on building and improving the website, tracking and technical foundations that a business can control.\u003c/p\u003e\n\n\u003cp\u003e\u003cstrong\u003eAlready getting website visits but not enough enquiries?\u003c/strong\u003e \u003ca href=\"/contact/\"\u003eContact Lishaq Solutions\u003c/a\u003e and share your website URL, the service or product you want to sell, and the problem you are facing. We can discuss whether your next improvement should be better landing pages, technical optimization, lead tracking or a custom reporting dashboard.\u003c/p\u003e\n\n\u003ch2\u003eFrequently Asked Questions\u003c/h2\u003e\n\n\u003ch3\u003eWhat is the new Google Search Console AI report?\u003c/h3\u003e\n\n\u003cp\u003eIt is the Generative AI performance report in Search Console. It measures how your website performs in supported AI search features such as AI Overviews and AI Mode. On 1 December 2026, Google added clicks and CTR to the existing impression reporting.\u003c/p\u003e\n\n\u003ch3\u003eCan Google Search Console show clicks from AI Overviews?\u003c/h3\u003e\n\n\u003cp\u003eYes. The Generative AI performance report includes clicks, impressions and CTR from supported Google Search generative AI features, including AI Overviews and AI Mode.\u003c/p\u003e\n\n\u003ch3\u003eCan I see individual AI search queries?\u003c/h3\u003e\n\n\u003cp\u003eNot necessarily. Google groups semantically similar AI search queries in Search Console Insights to protect searchers' privacy. The new query-group card also rolls out gradually, and impression-share information is displayed in percentage ranges for eligible groups.\u003c/p\u003e\n\n\u003ch3\u003eDoes the AI performance report include ChatGPT or the Gemini app?\u003c/h3\u003e\n\n\u003cp\u003eNo. The Search report covers supported generative AI features within Google Search, including AI Overviews and AI Mode. It does not include the Gemini app or other non-Search Google products. Discover has a separate generative AI performance report.\u003c/p\u003e\n\n\u003ch3\u003eWhy can't I see the AI performance report?\u003c/h3\u003e\n\n\u003cp\u003eGoogle says the report may not appear when a property has not received enough impressions from supported AI search features. Check that your property is verified and has not been excluded from those features. The Insights query-group card and property-group features also have gradual rollouts.\u003c/p\u003e\n\n\u003ch3\u003eDoes a high number of AI search impressions mean more website visitors?\u003c/h3\u003e\n\n\u003cp\u003eNo. Impressions measure how often links to your website were shown in supported AI search features. Clicks measure users who actually clicked through to the site. Review both metrics rather than treating impressions as visits.\u003c/p\u003e\n\n\u003ch3\u003eHow do I measure leads from organic search traffic?\u003c/h3\u003e\n\n\u003cp\u003eUse Google Analytics 4 to measure meaningful actions such as successful enquiry-form submissions. Google recommends the \u003ccode\u003egenerate_lead\u003c/code\u003e event for lead generation. Mark the event as a key event so you can evaluate how different traffic channels contribute to your business goals.\u003c/p\u003e\n\n\u003ch3\u003eCan I track WhatsApp clicks and contact form submissions separately?\u003c/h3\u003e\n\n\u003cp\u003eYes. Configure separate analytics events for WhatsApp clicks, telephone or email links, and successful form submissions. Treat contact-button clicks as engagement activity, not as confirmed leads.\u003c/p\u003e\n\n\u003ch3\u003eDoes my website need special GEO or AI schema to appear in AI Overviews?\u003c/h3\u003e\n\n\u003cp\u003eGoogle says there is no special schema.org markup required for generative AI search. Continue following normal SEO fundamentals, keep your content useful and accurate, and make sure important pages can be crawled and indexed.\u003c/p\u003e\n\n\u003ch3\u003eCan a slow website affect visitors who arrive from AI search results?\u003c/h3\u003e\n\n\u003cp\u003eA slow or difficult-to-use landing page can create a poor experience regardless of the traffic source. Review mobile usability, loading performance, content readability and the contact journey.\u003c/p\u003e\n\n\u003ch3\u003eCan I build a custom dashboard to monitor my website leads?\u003c/h3\u003e\n\n\u003cp\u003eYes, a custom dashboard can organize supported analytics and business data into selected KPIs, charts and reports. The available integrations depend on the source systems and their access methods. For simpler websites, the standard Search Console and Analytics reports may be sufficient.\u003c/p\u003e\n\n\u003ch2\u003eOfficial Sources and Further Reading\u003c/h2\u003e\n\n\u003cul\u003e\n  \u003cli\u003e\u003ca href=\"https://developers.google.com/search/blog/2026/12/search-generative-ai-insights\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Central — New AI Search Clicks, CTR, Query Groups and Property Group Reporting (1 December 2026)\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://support.google.com/webmasters/answer/16984139\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Console Help — Generative AI Performance Report for Search\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Central — Optimizing Websites for Generative AI Features\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://developers.google.com/search/blog/2026/12/the-ai-search-conversation\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Central — How to Be Heard Within the AI Search Conversation (1 December 2026)\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic/\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Search Central — Identify Google Search Traffic in Analytics and Server Logs\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://support.google.com/analytics/answer/12946393\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Analytics Help — How to Measure Key Events\u003c/a\u003e\u003c/li\u003e\n  \u003cli\u003e\u003ca href=\"https://support.google.com/analytics/answer/13128484\" target=\"_blank\" rel=\"noopener noreferrer\"\u003eGoogle Analytics Help — Mark Events as Key Events\u003c/a\u003e\u003c/li\u003e\n\u003c/ul\u003e","category":"SEO \u0026 Website Growth","author":"Muhammad Ishaq","date":"2026-12-05T19:00:00.000Z","updated_at":"2026-12-05T19:00:00.000Z","image":"https://lishaqsolutions.com/images/blogs/google-search-console-ai-report-2026.webp","meta_description":"Google now reports AI Overviews and AI Mode clicks and CTR. Learn to track AI search traffic, measure leads and improve pages that convert."};
+</script>
+
+
+
+    <!-- Common schemas -->
+    <script id="organization" type="application/ld+json"></script>
+
+    <script id="website" type="application/ld+json"></script>
+
+
+    <!-- Page Schema -->
+    <script id="page-schema" type="application/ld+json"></script>
+
+    <script src="/js/schema.js"></script>
+
+</body>
+
+</html>
