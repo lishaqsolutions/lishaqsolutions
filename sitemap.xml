@@ -2,7 +2,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-    <!-- Main Pages -->
     <url>
         <loc>https://lishaqsolutions.com/</loc>
     </url>
@@ -25,12 +24,10 @@
         <loc>https://lishaqsolutions.com/services/</loc>
     </url>
 
-    <!-- Products -->
     <url>
         <loc>https://lishaqsolutions.com/products/pharmadesk/</loc>
     </url>
 
-    <!-- Service Pages -->
     <url>
         <loc>https://lishaqsolutions.com/services/pos-system/</loc>
     </url>
@@ -59,7 +56,6 @@
         <loc>https://lishaqsolutions.com/services/coding-mentorship/</loc>
     </url>
 
-    <!-- Project Case Studies -->
     <url>
         <loc>https://lishaqsolutions.com/projects/restaurant-pos-pro/</loc>
     </url>
@@ -91,7 +87,6 @@
         <loc>https://lishaqsolutions.com/projects/al-rawan-uniform-store/</loc>
     </url>
 
-    <!-- Blog Articles -->
     <url>
         <loc>https://lishaqsolutions.com/blog/google-search-console-ai-report-2026/</loc>
         <lastmod>2026-12-05</lastmod>
